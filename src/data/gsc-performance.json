@@ -9,11 +9,11 @@
     "query",
     "page"
   ],
-  "generatedAt": "2026-12-28T15:40:40.042Z",
+  "generatedAt": "2026-12-28T23:50:40.676Z",
   "totals": {
-    "clicks": 30,
-    "impressions": 14815,
-    "ctr": 0.002
+    "clicks": 32,
+    "impressions": 16665,
+    "ctr": 0.0019
   },
   "rows": [
     {
@@ -62,9 +62,29 @@
         "https://gasolinabarata.org/precio-diesel/badajoz"
       ],
       "clicks": 1,
-      "impressions": 57,
-      "ctr": 0.0175,
-      "position": 21.44
+      "impressions": 80,
+      "ctr": 0.0125,
+      "position": 18.45
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/barcelona/vilafranca-del-penedes"
+      ],
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 0.0455,
+      "position": 7.5
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/santa-cruz-de-tenerife"
+      ],
+      "clicks": 1,
+      "impressions": 172,
+      "ctr": 0.0058,
+      "position": 6.92
     },
     {
       "keys": [
@@ -72,9 +92,9 @@
         "https://gasolinabarata.org/precio-diesel/toledo/toledo"
       ],
       "clicks": 1,
-      "impressions": 22,
-      "ctr": 0.0455,
-      "position": 8.59
+      "impressions": 73,
+      "ctr": 0.0137,
+      "position": 9.27
     },
     {
       "keys": [
@@ -212,9 +232,9 @@
         "https://gasolinabarata.org/marca/plenoil/valencia-valencia"
       ],
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 0.04,
-      "position": 7.64
+      "impressions": 27,
+      "ctr": 0.037,
+      "position": 7.37
     },
     {
       "keys": [
@@ -489,6 +509,16 @@
     {
       "keys": [
         "a cuanto esta el diesel hoy",
+        "https://gasolinabarata.org/precio-diesel/rioja-la"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "a cuanto esta el diesel hoy",
         "https://gasolinabarata.org/precio-diesel/sevilla"
       ],
       "clicks": 0,
@@ -652,9 +682,9 @@
         "https://gasolinabarata.org/precio-gasolina/madrid"
       ],
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 48,
       "ctr": 0,
-      "position": 53.3
+      "position": 53.58
     },
     {
       "keys": [
@@ -692,9 +722,9 @@
         "https://gasolinabarata.org/precio-gasolina/madrid"
       ],
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 33,
       "ctr": 0,
-      "position": 51.22
+      "position": 51.39
     },
     {
       "keys": [
@@ -902,9 +932,9 @@
         "https://gasolinabarata.org/marca/ballenoil/gipuzkoa"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 7.5
     },
     {
       "keys": [
@@ -1082,9 +1112,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 20.47
+      "position": 20
     },
     {
       "keys": [
@@ -1122,9 +1152,9 @@
         "https://gasolinabarata.org/marca/cepsa/cordoba"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 39.29
+      "position": 39.27
     },
     {
       "keys": [
@@ -1472,9 +1502,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 20.22
+      "position": 20.5
     },
     {
       "keys": [
@@ -1482,9 +1512,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 20.38
+      "position": 20
     },
     {
       "keys": [
@@ -2072,9 +2102,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante"
       ],
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 28,
       "ctr": 0,
-      "position": 30.26
+      "position": 30.14
     },
     {
       "keys": [
@@ -2082,9 +2112,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 27,
       "ctr": 0,
-      "position": 52.92
+      "position": 53
     },
     {
       "keys": [
@@ -2092,9 +2122,9 @@
         "https://gasolinabarata.org/precio-gasolina/madrid"
       ],
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 32,
       "ctr": 0,
-      "position": 31.5
+      "position": 31.75
     },
     {
       "keys": [
@@ -2102,9 +2132,9 @@
         "https://gasolinabarata.org/precio-gasolina/madrid/madrid"
       ],
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 53,
       "ctr": 0,
-      "position": 43.57
+      "position": 43.94
     },
     {
       "keys": [
@@ -2122,9 +2152,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia"
       ],
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 28,
       "ctr": 0,
-      "position": 33.7
+      "position": 33.43
     },
     {
       "keys": [
@@ -2132,9 +2162,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/murcia"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 50.27
+      "position": 50.04
     },
     {
       "keys": [
@@ -2302,9 +2332,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 35.36
+      "position": 35.22
     },
     {
       "keys": [
@@ -2312,9 +2342,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/murcia"
       ],
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 51.88
+      "position": 52.61
     },
     {
       "keys": [
@@ -2355,6 +2385,16 @@
       "impressions": 2,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "keys": [
+        "comparing diesel",
+        "https://gasolinabarata.org/precio-diesel/bizkaia/bilbao"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
     },
     {
       "keys": [
@@ -2430,6 +2470,16 @@
       "keys": [
         "comparing diesel",
         "https://gasolinabarata.org/precio-diesel/huelva"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "comparing diesel",
+        "https://gasolinabarata.org/precio-diesel/jaen"
       ],
       "clicks": 0,
       "impressions": 1,
@@ -2549,6 +2599,16 @@
     {
       "keys": [
         "consumo elevado de combustible barato",
+        "https://gasolinabarata.org/blog"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 79
+    },
+    {
+      "keys": [
+        "consumo elevado de combustible barato",
         "https://gasolinabarata.org/blog/por-que-sube-la-gasolina-y-el-diesel-en-espana-pese-a-los-descuentos-del-gobiern-mvt19v2v"
       ],
       "clicks": 0,
@@ -2575,6 +2635,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9
+    },
+    {
+      "keys": [
+        "cual es el diesel barato",
+        "https://gasolinabarata.org/precio-diesel/burgos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
     },
     {
       "keys": [
@@ -2678,6 +2748,16 @@
     },
     {
       "keys": [
+        "cuanto está el diesel hoy",
+        "https://gasolinabarata.org/precio-diesel/caceres/malpartida-de-caceres"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
         "cuanto está la gasolina",
         "https://gasolinabarata.org/precio-gasolina/cadiz/barbate"
       ],
@@ -2752,9 +2832,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 48
+      "position": 47.94
     },
     {
       "keys": [
@@ -2762,9 +2842,19 @@
         "https://gasolinabarata.org/precio-gasolina/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
-      "position": 58.68
+      "position": 59.1
+    },
+    {
+      "keys": [
+        "descuento gasolinera cartagena",
+        "https://gasolinabarata.org/precio-diesel/murcia/cartagena"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66
     },
     {
       "keys": [
@@ -3312,9 +3402,9 @@
         "https://gasolinabarata.org/precio-diesel/alicante"
       ],
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 31,
       "ctr": 0,
-      "position": 23.2
+      "position": 23.06
     },
     {
       "keys": [
@@ -3322,9 +3412,9 @@
         "https://gasolinabarata.org/precio-diesel/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 26.17
+      "position": 27.43
     },
     {
       "keys": [
@@ -3332,9 +3422,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 52.82
+      "position": 53.17
     },
     {
       "keys": [
@@ -3342,9 +3432,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 30,
       "ctr": 0,
-      "position": 58.83
+      "position": 59.2
     },
     {
       "keys": [
@@ -3352,9 +3442,9 @@
         "https://gasolinabarata.org/precio-diesel/almeria"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 12.33
+      "position": 12.4
     },
     {
       "keys": [
@@ -3402,9 +3492,9 @@
         "https://gasolinabarata.org/precio-diesel/bizkaia"
       ],
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 18,
       "ctr": 0,
-      "position": 9.63
+      "position": 9.72
     },
     {
       "keys": [
@@ -3432,9 +3522,9 @@
         "https://gasolinabarata.org/precio-diesel/cantabria"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 11.89
+      "position": 11.8
     },
     {
       "keys": [
@@ -3662,9 +3752,9 @@
         "https://gasolinabarata.org/precio-diesel/granada/granada"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 12
+      "position": 11
     },
     {
       "keys": [
@@ -3862,9 +3952,9 @@
         "https://gasolinabarata.org/precio-diesel/valladolid"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 15.57
+      "position": 16.63
     },
     {
       "keys": [
@@ -3872,9 +3962,9 @@
         "https://gasolinabarata.org/precio-diesel/valladolid/valladolid"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 36.5
+      "position": 37
     },
     {
       "keys": [
@@ -3882,9 +3972,9 @@
         "https://gasolinabarata.org/precio-gasolina/valladolid/valladolid"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 61
+      "position": 57
     },
     {
       "keys": [
@@ -4172,9 +4262,9 @@
         "https://gasolinabarata.org/marca/cepsa/alicante"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 25.55
+      "position": 25.33
     },
     {
       "keys": [
@@ -4182,9 +4272,9 @@
         "https://gasolinabarata.org/precio-diesel/alicante"
       ],
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 17,
       "ctr": 0,
-      "position": 59.19
+      "position": 59
     },
     {
       "keys": [
@@ -4222,9 +4312,9 @@
         "https://gasolinabarata.org/precio-diesel/coruna-a"
       ],
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 17,
       "ctr": 0,
-      "position": 11.13
+      "position": 11
     },
     {
       "keys": [
@@ -4312,9 +4402,9 @@
         "https://gasolinabarata.org/precio-diesel/badajoz"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10
+      "position": 8.5
     },
     {
       "keys": [
@@ -4495,6 +4585,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "keys": [
+        "diesel gasolina",
+        "https://gasolinabarata.org/precio-diesel/madrid"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
     },
     {
       "keys": [
@@ -5519,6 +5619,16 @@
     {
       "keys": [
         "diesel precio hoy",
+        "https://gasolinabarata.org/precio-diesel/murcia/torre-pacheco"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "diesel precio hoy",
         "https://gasolinabarata.org/precio-gasolina/barcelona/igualada"
       ],
       "clicks": 0,
@@ -5569,6 +5679,16 @@
     {
       "keys": [
         "diesel sevilla",
+        "https://gasolinabarata.org/precio-diesel/sevilla"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 30.33
+    },
+    {
+      "keys": [
+        "diesel sevilla",
         "https://gasolinabarata.org/precio-diesel/sevilla/paradas"
       ],
       "clicks": 0,
@@ -5589,12 +5709,22 @@
     {
       "keys": [
         "diesel valladolid",
+        "https://gasolinabarata.org/precio-diesel/valladolid"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 25.5
+    },
+    {
+      "keys": [
+        "diesel valladolid",
         "https://gasolinabarata.org/precio-diesel/valladolid/valladolid"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 61
+      "position": 47.33
     },
     {
       "keys": [
@@ -5752,9 +5882,9 @@
         "https://gasolinabarata.org/precio-diesel/madrid"
       ],
       "clicks": 0,
-      "impressions": 53,
+      "impressions": 54,
       "ctr": 0,
-      "position": 5.7
+      "position": 5.74
     },
     {
       "keys": [
@@ -5832,9 +5962,9 @@
         "https://gasolinabarata.org/precio-diesel/toledo"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 4.8
+      "position": 4.64
     },
     {
       "keys": [
@@ -6152,9 +6282,9 @@
         "https://gasolinabarata.org/precio-diesel/albacete"
       ],
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 47,
       "ctr": 0,
-      "position": 8.3
+      "position": 8.85
     },
     {
       "keys": [
@@ -6162,9 +6292,19 @@
         "https://gasolinabarata.org/precio-diesel/albacete/hellin"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 9,
       "ctr": 0,
-      "position": 9
+      "position": 9.89
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/albacete/villarrobledo"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10
     },
     {
       "keys": [
@@ -6182,9 +6322,9 @@
         "https://gasolinabarata.org/precio-diesel/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 26,
       "ctr": 0,
-      "position": 9.88
+      "position": 10.31
     },
     {
       "keys": [
@@ -6192,9 +6332,19 @@
         "https://gasolinabarata.org/precio-diesel/alicante/altea"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 3
+      "position": 7
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/alicante/benissa"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
     },
     {
       "keys": [
@@ -6212,9 +6362,19 @@
         "https://gasolinabarata.org/precio-diesel/alicante/calpecalp"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8
+      "position": 9.86
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/alicante/denia"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10
     },
     {
       "keys": [
@@ -6232,7 +6392,7 @@
         "https://gasolinabarata.org/precio-diesel/alicante/javeaxabia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 15,
       "ctr": 0,
       "position": 7.8
     },
@@ -6252,9 +6412,9 @@
         "https://gasolinabarata.org/precio-diesel/alicante/san-vicente-del-raspeigsant-vicent-del-raspeig"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9
+      "position": 10.25
     },
     {
       "keys": [
@@ -6262,9 +6422,9 @@
         "https://gasolinabarata.org/precio-diesel/almeria"
       ],
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 85,
       "ctr": 0,
-      "position": 10.73
+      "position": 10.56
     },
     {
       "keys": [
@@ -6272,9 +6432,19 @@
         "https://gasolinabarata.org/precio-diesel/almeria/ejido-el"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 28,
       "ctr": 0,
-      "position": 9
+      "position": 10.32
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/almeria/huercal-overa"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.75
     },
     {
       "keys": [
@@ -6282,9 +6452,9 @@
         "https://gasolinabarata.org/precio-diesel/asturias"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 12
+      "position": 8
     },
     {
       "keys": [
@@ -6292,9 +6462,9 @@
         "https://gasolinabarata.org/precio-diesel/avila"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 10,
       "ctr": 0,
-      "position": 10.8
+      "position": 11
     },
     {
       "keys": [
@@ -6302,9 +6472,9 @@
         "https://gasolinabarata.org/precio-diesel/badajoz/badajoz"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 52
+      "position": 45.75
     },
     {
       "keys": [
@@ -6312,9 +6482,19 @@
         "https://gasolinabarata.org/precio-diesel/badajoz/jerez-de-los-caballeros"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7
+      "position": 9.75
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/barcelona"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10.5
     },
     {
       "keys": [
@@ -6322,9 +6502,9 @@
         "https://gasolinabarata.org/precio-diesel/barcelona/badalona"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 51,
       "ctr": 0,
-      "position": 8.59
+      "position": 9.61
     },
     {
       "keys": [
@@ -6332,9 +6512,9 @@
         "https://gasolinabarata.org/precio-diesel/barcelona/barbera-del-valles"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 7,
       "ctr": 0,
-      "position": 11
+      "position": 9.57
     },
     {
       "keys": [
@@ -6349,22 +6529,22 @@
     {
       "keys": [
         "diésel",
-        "https://gasolinabarata.org/precio-diesel/barcelona/vic"
+        "https://gasolinabarata.org/precio-diesel/barcelona/vallirana"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 4,
       "ctr": 0,
-      "position": 8.85
+      "position": 9.25
     },
     {
       "keys": [
         "diésel",
-        "https://gasolinabarata.org/precio-diesel/barcelona/vilafranca-del-penedes"
+        "https://gasolinabarata.org/precio-diesel/barcelona/vic"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 23,
       "ctr": 0,
-      "position": 7
+      "position": 8.74
     },
     {
       "keys": [
@@ -6372,9 +6552,9 @@
         "https://gasolinabarata.org/precio-diesel/bizkaia"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 12
+      "position": 11
     },
     {
       "keys": [
@@ -6382,9 +6562,9 @@
         "https://gasolinabarata.org/precio-diesel/bizkaia/bilbao"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 22,
       "ctr": 0,
-      "position": 8.58
+      "position": 8.5
     },
     {
       "keys": [
@@ -6392,9 +6572,9 @@
         "https://gasolinabarata.org/precio-diesel/burgos"
       ],
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 73,
       "ctr": 0,
-      "position": 9.35
+      "position": 10.36
     },
     {
       "keys": [
@@ -6402,9 +6582,9 @@
         "https://gasolinabarata.org/precio-diesel/caceres"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 54,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.63
     },
     {
       "keys": [
@@ -6412,9 +6592,9 @@
         "https://gasolinabarata.org/precio-diesel/cadiz"
       ],
       "clicks": 0,
-      "impressions": 64,
+      "impressions": 148,
       "ctr": 0,
-      "position": 12.78
+      "position": 10.78
     },
     {
       "keys": [
@@ -6422,9 +6602,19 @@
         "https://gasolinabarata.org/precio-diesel/cadiz/puerto-real"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 13,
       "ctr": 0,
-      "position": 10.33
+      "position": 10.54
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/cadiz/tarifa"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
     },
     {
       "keys": [
@@ -6432,9 +6622,19 @@
         "https://gasolinabarata.org/precio-diesel/cantabria/castro-urdiales"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 17,
       "ctr": 0,
-      "position": 8
+      "position": 9.24
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/cantabria/colindres"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 11
     },
     {
       "keys": [
@@ -6452,9 +6652,9 @@
         "https://gasolinabarata.org/precio-diesel/castellon-castello/vall-duixo-la"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8
+      "position": 10.29
     },
     {
       "keys": [
@@ -6462,9 +6662,9 @@
         "https://gasolinabarata.org/precio-diesel/ceuta"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 27,
       "ctr": 0,
-      "position": 9.8
+      "position": 10.48
     },
     {
       "keys": [
@@ -6472,9 +6672,9 @@
         "https://gasolinabarata.org/precio-diesel/ciudad-real"
       ],
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 90,
       "ctr": 0,
-      "position": 8.94
+      "position": 9.37
     },
     {
       "keys": [
@@ -6482,9 +6682,9 @@
         "https://gasolinabarata.org/precio-diesel/ciudad-real/alcazar-de-san-juan"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 27,
       "ctr": 0,
-      "position": 9.38
+      "position": 9.15
     },
     {
       "keys": [
@@ -6492,9 +6692,9 @@
         "https://gasolinabarata.org/precio-diesel/ciudad-real/argamasilla-de-calatrava"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 9.5
     },
     {
       "keys": [
@@ -6502,9 +6702,19 @@
         "https://gasolinabarata.org/precio-diesel/ciudad-real/manzanares"
       ],
       "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 10.6
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/ciudad-real/miguelturra"
+      ],
+      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 13
+      "position": 12
     },
     {
       "keys": [
@@ -6519,12 +6729,22 @@
     {
       "keys": [
         "diésel",
+        "https://gasolinabarata.org/precio-diesel/ciudad-real/torralba-de-calatrava"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "diésel",
         "https://gasolinabarata.org/precio-diesel/cordoba"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 10,
       "ctr": 0,
-      "position": 12.71
+      "position": 11.5
     },
     {
       "keys": [
@@ -6532,9 +6752,9 @@
         "https://gasolinabarata.org/precio-diesel/cordoba/baena"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 10,
       "ctr": 0,
-      "position": 11
+      "position": 10.3
     },
     {
       "keys": [
@@ -6542,9 +6762,9 @@
         "https://gasolinabarata.org/precio-diesel/coruna-a"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 41,
       "ctr": 0,
-      "position": 10.67
+      "position": 10.34
     },
     {
       "keys": [
@@ -6552,9 +6772,9 @@
         "https://gasolinabarata.org/precio-diesel/coruna-a/naron"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 5,
       "ctr": 0,
-      "position": 9
+      "position": 9.8
     },
     {
       "keys": [
@@ -6562,9 +6782,9 @@
         "https://gasolinabarata.org/precio-diesel/cuenca"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 10
+      "position": 11.33
     },
     {
       "keys": [
@@ -6572,9 +6792,9 @@
         "https://gasolinabarata.org/precio-diesel/gipuzkoa/beasain"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9
+      "position": 10
     },
     {
       "keys": [
@@ -6582,9 +6802,9 @@
         "https://gasolinabarata.org/precio-diesel/gipuzkoa/irun"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 28,
       "ctr": 0,
-      "position": 6.5
+      "position": 8.82
     },
     {
       "keys": [
@@ -6592,9 +6812,9 @@
         "https://gasolinabarata.org/precio-diesel/girona"
       ],
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 43,
       "ctr": 0,
-      "position": 10
+      "position": 9.72
     },
     {
       "keys": [
@@ -6612,9 +6832,19 @@
         "https://gasolinabarata.org/precio-diesel/girona/figueres"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 20,
       "ctr": 0,
-      "position": 7.55
+      "position": 8.9
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/girona/lloret-de-mar"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10.33
     },
     {
       "keys": [
@@ -6642,9 +6872,9 @@
         "https://gasolinabarata.org/precio-diesel/granada"
       ],
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 55,
       "ctr": 0,
-      "position": 16.26
+      "position": 13.35
     },
     {
       "keys": [
@@ -6652,9 +6882,9 @@
         "https://gasolinabarata.org/precio-diesel/granada/granada"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 21,
       "ctr": 0,
-      "position": 11.8
+      "position": 11.38
     },
     {
       "keys": [
@@ -6662,9 +6892,9 @@
         "https://gasolinabarata.org/precio-diesel/granada/loja"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 10.25
+      "position": 10.57
     },
     {
       "keys": [
@@ -6672,9 +6902,9 @@
         "https://gasolinabarata.org/precio-diesel/huelva"
       ],
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 57,
       "ctr": 0,
-      "position": 12.59
+      "position": 11.63
     },
     {
       "keys": [
@@ -6682,9 +6912,19 @@
         "https://gasolinabarata.org/precio-diesel/huelva/isla-cristina"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.5
+      "position": 9
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/huelva/lepe"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 10.25
     },
     {
       "keys": [
@@ -6702,9 +6942,9 @@
         "https://gasolinabarata.org/precio-diesel/huesca/fraga"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9
+      "position": 10.5
     },
     {
       "keys": [
@@ -6712,9 +6952,9 @@
         "https://gasolinabarata.org/precio-diesel/huesca/huesca"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 22,
       "ctr": 0,
-      "position": 9.83
+      "position": 9.45
     },
     {
       "keys": [
@@ -6722,9 +6962,9 @@
         "https://gasolinabarata.org/precio-diesel/jaen"
       ],
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 64,
       "ctr": 0,
-      "position": 16.35
+      "position": 13.97
     },
     {
       "keys": [
@@ -6732,9 +6972,9 @@
         "https://gasolinabarata.org/precio-diesel/jaen/andujar"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 31,
       "ctr": 0,
-      "position": 9
+      "position": 8.55
     },
     {
       "keys": [
@@ -6749,12 +6989,22 @@
     {
       "keys": [
         "diésel",
+        "https://gasolinabarata.org/precio-diesel/jaen/torreperogil"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "diésel",
         "https://gasolinabarata.org/precio-diesel/leon"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 24,
       "ctr": 0,
-      "position": 8.73
+      "position": 9.67
     },
     {
       "keys": [
@@ -6772,9 +7022,9 @@
         "https://gasolinabarata.org/precio-diesel/lleida"
       ],
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 83,
       "ctr": 0,
-      "position": 8.63
+      "position": 9
     },
     {
       "keys": [
@@ -6782,9 +7032,9 @@
         "https://gasolinabarata.org/precio-diesel/lleida/mollerussa"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 6,
       "ctr": 0,
-      "position": 10
+      "position": 9
     },
     {
       "keys": [
@@ -6792,9 +7042,9 @@
         "https://gasolinabarata.org/precio-diesel/lugo"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 25,
       "ctr": 0,
-      "position": 9.23
+      "position": 9.08
     },
     {
       "keys": [
@@ -6802,9 +7052,9 @@
         "https://gasolinabarata.org/precio-diesel/lugo/ribadeo"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 8
+      "position": 10
     },
     {
       "keys": [
@@ -6812,9 +7062,19 @@
         "https://gasolinabarata.org/precio-diesel/madrid/alcala-de-henares"
       ],
       "clicks": 0,
-      "impressions": 56,
+      "impressions": 131,
       "ctr": 0,
-      "position": 8.88
+      "position": 9.1
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/madrid/colmenar-viejo"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
     },
     {
       "keys": [
@@ -6822,9 +7082,9 @@
         "https://gasolinabarata.org/precio-diesel/madrid/leganes"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 57,
       "ctr": 0,
-      "position": 9.93
+      "position": 10.63
     },
     {
       "keys": [
@@ -6832,9 +7092,9 @@
         "https://gasolinabarata.org/precio-diesel/madrid/meco"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 7,
       "ctr": 0,
-      "position": 11
+      "position": 10
     },
     {
       "keys": [
@@ -6842,9 +7102,9 @@
         "https://gasolinabarata.org/precio-diesel/madrid/parla"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 17,
       "ctr": 0,
-      "position": 9.33
+      "position": 10.12
     },
     {
       "keys": [
@@ -6852,9 +7112,19 @@
         "https://gasolinabarata.org/precio-diesel/malaga"
       ],
       "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/malaga/casares"
+      ],
+      "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 8.75
+      "position": 9.5
     },
     {
       "keys": [
@@ -6862,9 +7132,9 @@
         "https://gasolinabarata.org/precio-diesel/malaga/nerja"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 6,
       "ctr": 0,
-      "position": 8
+      "position": 9.67
     },
     {
       "keys": [
@@ -6872,9 +7142,9 @@
         "https://gasolinabarata.org/precio-diesel/malaga/torremolinos"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 26,
       "ctr": 0,
-      "position": 10.8
+      "position": 11.19
     },
     {
       "keys": [
@@ -6892,9 +7162,29 @@
         "https://gasolinabarata.org/precio-diesel/murcia"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 8,
       "ctr": 0,
-      "position": 6.5
+      "position": 8.63
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/murcia/bullas"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.25
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/murcia/cartagena"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 10.6
     },
     {
       "keys": [
@@ -6902,7 +7192,7 @@
         "https://gasolinabarata.org/precio-diesel/murcia/lorca"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 11
     },
@@ -6912,9 +7202,9 @@
         "https://gasolinabarata.org/precio-diesel/murcia/mazarron"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.67
+      "position": 7.91
     },
     {
       "keys": [
@@ -6922,9 +7212,9 @@
         "https://gasolinabarata.org/precio-diesel/murcia/torre-pacheco"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 20,
       "ctr": 0,
-      "position": 9
+      "position": 8.75
     },
     {
       "keys": [
@@ -6932,9 +7222,9 @@
         "https://gasolinabarata.org/precio-diesel/murcia/totana"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 13,
       "ctr": 0,
-      "position": 6.5
+      "position": 8.08
     },
     {
       "keys": [
@@ -6942,9 +7232,9 @@
         "https://gasolinabarata.org/precio-diesel/murcia/yecla"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 19,
       "ctr": 0,
-      "position": 6.25
+      "position": 8.05
     },
     {
       "keys": [
@@ -6952,9 +7242,9 @@
         "https://gasolinabarata.org/precio-diesel/navarra"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 8
+      "position": 7.5
     },
     {
       "keys": [
@@ -6962,9 +7252,9 @@
         "https://gasolinabarata.org/precio-diesel/navarra/pamplonairuna"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9
+      "position": 10.86
     },
     {
       "keys": [
@@ -6972,9 +7262,9 @@
         "https://gasolinabarata.org/precio-diesel/ourense"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 17,
       "ctr": 0,
-      "position": 9.25
+      "position": 8.82
     },
     {
       "keys": [
@@ -6992,9 +7282,19 @@
         "https://gasolinabarata.org/precio-diesel/palmas-las/palmas-de-gran-canaria-las"
       ],
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 23,
       "ctr": 0,
-      "position": 11.05
+      "position": 10.65
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/palmas-las/telde"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
     },
     {
       "keys": [
@@ -7002,7 +7302,17 @@
         "https://gasolinabarata.org/precio-diesel/pontevedra"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8.71
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/rioja-la"
+      ],
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 10
     },
@@ -7012,19 +7322,9 @@
         "https://gasolinabarata.org/precio-diesel/salamanca"
       ],
       "clicks": 0,
-      "impressions": 63,
+      "impressions": 112,
       "ctr": 0,
-      "position": 8.4
-    },
-    {
-      "keys": [
-        "diésel",
-        "https://gasolinabarata.org/precio-diesel/santa-cruz-de-tenerife"
-      ],
-      "clicks": 0,
-      "impressions": 79,
-      "ctr": 0,
-      "position": 7.03
+      "position": 8.01
     },
     {
       "keys": [
@@ -7042,9 +7342,9 @@
         "https://gasolinabarata.org/precio-diesel/segovia"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 4.5
     },
     {
       "keys": [
@@ -7052,9 +7352,19 @@
         "https://gasolinabarata.org/precio-diesel/sevilla/dos-hermanas"
       ],
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 57,
       "ctr": 0,
-      "position": 9.27
+      "position": 9.6
+    },
+    {
+      "keys": [
+        "diésel",
+        "https://gasolinabarata.org/precio-diesel/sevilla/osuna"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
     },
     {
       "keys": [
@@ -7062,9 +7372,9 @@
         "https://gasolinabarata.org/precio-diesel/soria"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 29,
       "ctr": 0,
-      "position": 9
+      "position": 10.41
     },
     {
       "keys": [
@@ -7082,9 +7392,9 @@
         "https://gasolinabarata.org/precio-diesel/tarragona"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 11.5
+      "position": 11.75
     },
     {
       "keys": [
@@ -7092,9 +7402,9 @@
         "https://gasolinabarata.org/precio-diesel/tarragona/calafell"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 16,
       "ctr": 0,
-      "position": 7.5
+      "position": 9.38
     },
     {
       "keys": [
@@ -7112,9 +7422,9 @@
         "https://gasolinabarata.org/precio-diesel/tarragona/salou"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 11,
       "ctr": 0,
-      "position": 10
+      "position": 9.64
     },
     {
       "keys": [
@@ -7122,9 +7432,9 @@
         "https://gasolinabarata.org/precio-diesel/teruel"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 11,
       "ctr": 0,
-      "position": 8
+      "position": 8.27
     },
     {
       "keys": [
@@ -7132,7 +7442,7 @@
         "https://gasolinabarata.org/precio-diesel/teruel/andorra"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 10
     },
@@ -7142,9 +7452,9 @@
         "https://gasolinabarata.org/precio-diesel/toledo"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 19,
       "ctr": 0,
-      "position": 46.73
+      "position": 38.68
     },
     {
       "keys": [
@@ -7162,9 +7472,9 @@
         "https://gasolinabarata.org/precio-diesel/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 24,
       "ctr": 0,
-      "position": 45.83
+      "position": 27.29
     },
     {
       "keys": [
@@ -7172,9 +7482,9 @@
         "https://gasolinabarata.org/precio-diesel/valencia-valencia/saguntosagunt"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 16,
       "ctr": 0,
-      "position": 10.75
+      "position": 11.13
     },
     {
       "keys": [
@@ -7182,9 +7492,9 @@
         "https://gasolinabarata.org/precio-diesel/valladolid"
       ],
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 40.65
+      "position": 41.06
     },
     {
       "keys": [
@@ -7192,9 +7502,9 @@
         "https://gasolinabarata.org/precio-diesel/valladolid/valladolid"
       ],
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 50,
       "ctr": 0,
-      "position": 20.12
+      "position": 17.78
     },
     {
       "keys": [
@@ -7202,9 +7512,9 @@
         "https://gasolinabarata.org/precio-diesel/zamora"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 10.22
+      "position": 10.32
     },
     {
       "keys": [
@@ -7212,9 +7522,9 @@
         "https://gasolinabarata.org/precio-diesel/zaragoza"
       ],
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 57,
       "ctr": 0,
-      "position": 27.26
+      "position": 19.21
     },
     {
       "keys": [
@@ -7222,9 +7532,9 @@
         "https://gasolinabarata.org/precio-diesel/malaga"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 30,
       "ctr": 0,
-      "position": 48.32
+      "position": 47.9
     },
     {
       "keys": [
@@ -7385,6 +7695,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 11
+    },
+    {
+      "keys": [
+        "diésel hoy",
+        "https://gasolinabarata.org/precio-diesel/navarra/pamplonairuna"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
     },
     {
       "keys": [
@@ -7912,9 +8232,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 16.3
+      "position": 16.18
     },
     {
       "keys": [
@@ -7925,6 +8245,16 @@
       "impressions": 3,
       "ctr": 0,
       "position": 20
+    },
+    {
+      "keys": [
+        "estaciones repsol",
+        "https://gasolinabarata.org/marca/repsol/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 28.5
     },
     {
       "keys": [
@@ -8002,9 +8332,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 15
+      "position": 21
     },
     {
       "keys": [
@@ -8012,9 +8342,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 21,
       "ctr": 0,
-      "position": 20.06
+      "position": 19.9
     },
     {
       "keys": [
@@ -8032,9 +8362,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 18,
       "ctr": 0,
-      "position": 20.25
+      "position": 19.89
     },
     {
       "keys": [
@@ -8042,9 +8372,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 19.75
+      "position": 21.6
     },
     {
       "keys": [
@@ -8052,9 +8382,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 9,
       "ctr": 0,
-      "position": 17.17
+      "position": 16.67
     },
     {
       "keys": [
@@ -8182,9 +8512,9 @@
         "https://gasolinabarata.org/marca/galp/madrid"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 18
+      "position": 17.5
     },
     {
       "keys": [
@@ -8582,9 +8912,9 @@
         "https://gasolinabarata.org/precio-diesel/bizkaia"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 13.2
+      "position": 13.09
     },
     {
       "keys": [
@@ -9602,9 +9932,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 24.8
+      "position": 25
     },
     {
       "keys": [
@@ -9698,6 +10028,16 @@
     },
     {
       "keys": [
+        "gasoleo diesel",
+        "https://gasolinabarata.org/precio-diesel/ourense"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
         "gasolina",
         "https://gasolinabarata.org/precio-gasolina/albacete/hellin"
       ],
@@ -9765,6 +10105,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 12
+    },
+    {
+      "keys": [
+        "gasolina",
+        "https://gasolinabarata.org/precio-gasolina/alicante/teulada"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
     },
     {
       "keys": [
@@ -9982,9 +10332,9 @@
         "https://gasolinabarata.org/precio-gasolina/cadiz/barbate"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.5
+      "position": 6.33
     },
     {
       "keys": [
@@ -10242,9 +10592,9 @@
         "https://gasolinabarata.org/precio-gasolina/huelva/lepe"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 8
+      "position": 7.5
     },
     {
       "keys": [
@@ -10492,9 +10842,9 @@
         "https://gasolinabarata.org/precio-gasolina/ourense"
       ],
       "clicks": 0,
-      "impressions": 83,
+      "impressions": 85,
       "ctr": 0,
-      "position": 7.89
+      "position": 7.91
     },
     {
       "keys": [
@@ -10502,9 +10852,9 @@
         "https://gasolinabarata.org/precio-gasolina/palencia"
       ],
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 30,
       "ctr": 0,
-      "position": 8.21
+      "position": 8.23
     },
     {
       "keys": [
@@ -10512,9 +10862,19 @@
         "https://gasolinabarata.org/precio-gasolina/pontevedra"
       ],
       "clicks": 0,
-      "impressions": 55,
+      "impressions": 56,
       "ctr": 0,
-      "position": 7.45
+      "position": 7.41
+    },
+    {
+      "keys": [
+        "gasolina",
+        "https://gasolinabarata.org/precio-gasolina/pontevedra/cangas"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
     },
     {
       "keys": [
@@ -10542,9 +10902,9 @@
         "https://gasolinabarata.org/precio-gasolina/pontevedra/vigo"
       ],
       "clicks": 0,
-      "impressions": 73,
+      "impressions": 79,
       "ctr": 0,
-      "position": 8.96
+      "position": 8.86
     },
     {
       "keys": [
@@ -10642,9 +11002,9 @@
         "https://gasolinabarata.org/precio-gasolina/tarragona"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 9.18
+      "position": 9.08
     },
     {
       "keys": [
@@ -10705,6 +11065,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "keys": [
+        "gasolina",
+        "https://gasolinabarata.org/precio-gasolina/valencia-valencia/bunol"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
     },
     {
       "keys": [
@@ -11109,6 +11479,16 @@
     {
       "keys": [
         "gasolina 95 precio hoy",
+        "https://gasolinabarata.org/precio-gasolina/castellon-castello/villarrealvila-real"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "gasolina 95 precio hoy",
         "https://gasolinabarata.org/precio-gasolina/madrid/san-martin-de-valdeiglesias"
       ],
       "clicks": 0,
@@ -11118,13 +11498,23 @@
     },
     {
       "keys": [
+        "gasolina 95 repsol",
+        "https://gasolinabarata.org/marca/repsol/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 23
+    },
+    {
+      "keys": [
         "gasolina 95 repsol precio",
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 26.5
+      "position": 26.67
     },
     {
       "keys": [
@@ -11182,9 +11572,9 @@
         "https://gasolinabarata.org/precio-gasolina/arabaalava"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 66.47
+      "position": 66.38
     },
     {
       "keys": [
@@ -11192,9 +11582,9 @@
         "https://gasolinabarata.org/precio-gasolina/albacete"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 58.5
+      "position": 57.78
     },
     {
       "keys": [
@@ -11222,9 +11612,9 @@
         "https://gasolinabarata.org/precio-gasolina/gipuzkoa"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 55.33
+      "position": 55.23
     },
     {
       "keys": [
@@ -11232,9 +11622,9 @@
         "https://gasolinabarata.org/precio-gasolina/ourense"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 57.07
+      "position": 57.4
     },
     {
       "keys": [
@@ -11242,9 +11632,9 @@
         "https://gasolinabarata.org/precio-gasolina/tarragona"
       ],
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 55.05
+      "position": 54.95
     },
     {
       "keys": [
@@ -11389,6 +11779,16 @@
     {
       "keys": [
         "gasolina barata",
+        "https://gasolinabarata.org/precio-diesel/burgos"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "gasolina barata",
         "https://gasolinabarata.org/precio-diesel/burgos/briviesca"
       ],
       "clicks": 0,
@@ -11432,9 +11832,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 11.83
+      "position": 11.13
     },
     {
       "keys": [
@@ -11485,6 +11885,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 5
+    },
+    {
+      "keys": [
+        "gasolina barata",
+        "https://gasolinabarata.org/precio-gasolina/avila"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
     },
     {
       "keys": [
@@ -11679,6 +12089,16 @@
     {
       "keys": [
         "gasolina barata",
+        "https://gasolinabarata.org/precio-gasolina/castellon-castello"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "gasolina barata",
         "https://gasolinabarata.org/precio-gasolina/ciudad-real"
       ],
       "clicks": 0,
@@ -11812,9 +12232,9 @@
         "https://gasolinabarata.org/precio-gasolina/girona"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 11
+      "position": 11.33
     },
     {
       "keys": [
@@ -12352,7 +12772,7 @@
         "https://gasolinabarata.org/precio-gasolina/alicante"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
       "position": 23.14
     },
@@ -12362,9 +12782,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 28,
       "ctr": 0,
-      "position": 48.44
+      "position": 48.46
     },
     {
       "keys": [
@@ -13642,9 +14062,9 @@
         "https://gasolinabarata.org/precio-gasolina/tarragona"
       ],
       "clicks": 0,
-      "impressions": 78,
+      "impressions": 80,
       "ctr": 0,
-      "position": 22.09
+      "position": 22.32
     },
     {
       "keys": [
@@ -13652,9 +14072,9 @@
         "https://gasolinabarata.org/precio-gasolina/tarragona/tarragona"
       ],
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 22,
       "ctr": 0,
-      "position": 40.35
+      "position": 39.59
     },
     {
       "keys": [
@@ -13902,9 +14322,9 @@
         "https://gasolinabarata.org/marca/cepsa/alicante"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 28.67
+      "position": 28.6
     },
     {
       "keys": [
@@ -14109,6 +14529,16 @@
     {
       "keys": [
         "gasolina diesel",
+        "https://gasolinabarata.org/precio-diesel/malaga/nerja"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "gasolina diesel",
         "https://gasolinabarata.org/precio-diesel/sevilla/dos-hermanas"
       ],
       "clicks": 0,
@@ -14232,9 +14662,9 @@
         "https://gasolinabarata.org/precio-gasolina/malaga/malaga"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 52.46
+      "position": 52.57
     },
     {
       "keys": [
@@ -14395,6 +14825,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 13
+    },
+    {
+      "keys": [
+        "gasolina mais barata perto de mim",
+        "https://gasolinabarata.org/precio-gasolina/ourense"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
     },
     {
       "keys": [
@@ -14885,6 +15325,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 7
+    },
+    {
+      "keys": [
+        "gasolina más barata cerca de mi ubicación",
+        "https://gasolinabarata.org/precio-gasolina/lugo/guitiriz"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
     },
     {
       "keys": [
@@ -15422,9 +15872,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 25.25
+      "position": 25.4
     },
     {
       "keys": [
@@ -15442,9 +15892,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 18.78
+      "position": 18.5
     },
     {
       "keys": [
@@ -15505,6 +15955,16 @@
       "impressions": 2,
       "ctr": 0,
       "position": 40.5
+    },
+    {
+      "keys": [
+        "gasolina shell cerca de mí",
+        "https://gasolinabarata.org/marca/shell/segovia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
     },
     {
       "keys": [
@@ -15769,6 +16229,16 @@
     {
       "keys": [
         "gasolinas baratas cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/madrid/villarejo-de-salvanes"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "gasolinas baratas cerca de mi",
         "https://gasolinabarata.org/precio-gasolina/valencia-valencia/alberic"
       ],
       "clicks": 0,
@@ -15795,6 +16265,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 7
+    },
+    {
+      "keys": [
+        "gasolinera 24 horas alicante",
+        "https://gasolinabarata.org/precio-gasolina/alicante/ibi"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 98
     },
     {
       "keys": [
@@ -16302,9 +16782,9 @@
         "https://gasolinabarata.org/precio-gasolina/cordoba/palma-del-rio"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11
+      "position": 12
     },
     {
       "keys": [
@@ -16872,9 +17352,9 @@
         "https://gasolinabarata.org/precio-gasolina/avila"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12
+      "position": 11.5
     },
     {
       "keys": [
@@ -16992,9 +17472,19 @@
         "https://gasolinabarata.org/precio-gasolina/barcelona/sant-cugat-del-valles"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
       "position": 5
+    },
+    {
+      "keys": [
+        "gasolinera barata cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/barcelona/sant-feliu-de-llobregat"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12
     },
     {
       "keys": [
@@ -17229,6 +17719,16 @@
     {
       "keys": [
         "gasolinera barata cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/cordoba/iznajar"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "gasolinera barata cerca de mi",
         "https://gasolinabarata.org/precio-gasolina/coruna-a/betanzos"
       ],
       "clicks": 0,
@@ -17262,9 +17762,9 @@
         "https://gasolinabarata.org/precio-gasolina/coruna-a/ribeira"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 4
+      "position": 5
     },
     {
       "keys": [
@@ -17335,6 +17835,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 4
+    },
+    {
+      "keys": [
+        "gasolinera barata cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/granada/lecrin"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
     },
     {
       "keys": [
@@ -17569,12 +18079,22 @@
     {
       "keys": [
         "gasolinera barata cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/malaga/archidona"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "gasolinera barata cerca de mi",
         "https://gasolinabarata.org/precio-gasolina/malaga/ronda"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9.83
+      "position": 10
     },
     {
       "keys": [
@@ -17799,6 +18319,16 @@
     {
       "keys": [
         "gasolinera barata cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/valencia-valencia/rafelbunolrafelbunyol"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "gasolinera barata cerca de mi",
         "https://gasolinabarata.org/precio-gasolina/valencia-valencia/silla"
       ],
       "clicks": 0,
@@ -17872,9 +18402,9 @@
         "https://gasolinabarata.org/precio-gasolina/zamora/cobreros"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 4
+      "position": 5
     },
     {
       "keys": [
@@ -18065,6 +18595,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 12
+    },
+    {
+      "keys": [
+        "gasolinera barata cerca de mí",
+        "https://gasolinabarata.org/precio-gasolina/malaga/alhaurin-el-grande"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
     },
     {
       "keys": [
@@ -18412,9 +18952,9 @@
         "https://gasolinabarata.org/precio-gasolina/granada/granada"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 47
+      "position": 47.67
     },
     {
       "keys": [
@@ -18592,9 +19132,9 @@
         "https://gasolinabarata.org/precio-gasolina/barcelona/martorell"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 15
+      "position": 15.56
     },
     {
       "keys": [
@@ -18612,7 +19152,7 @@
         "https://gasolinabarata.org/precio-gasolina/barcelona/masquefa"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 18
     },
@@ -18622,9 +19162,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 34.5
+      "position": 34.37
     },
     {
       "keys": [
@@ -18632,9 +19172,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/murcia"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 52.13
+      "position": 51.81
     },
     {
       "keys": [
@@ -18992,9 +19532,9 @@
         "https://gasolinabarata.org/precio-gasolina/tarragona"
       ],
       "clicks": 0,
-      "impressions": 65,
+      "impressions": 66,
       "ctr": 0,
-      "position": 25.86
+      "position": 25.85
     },
     {
       "keys": [
@@ -19002,9 +19542,9 @@
         "https://gasolinabarata.org/precio-gasolina/tarragona/tarragona"
       ],
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 24,
       "ctr": 0,
-      "position": 40.48
+      "position": 40.54
     },
     {
       "keys": [
@@ -19132,9 +19672,9 @@
         "https://gasolinabarata.org/precio-gasolina/zaragoza"
       ],
       "clicks": 0,
-      "impressions": 62,
+      "impressions": 64,
       "ctr": 0,
-      "position": 30.16
+      "position": 30.03
     },
     {
       "keys": [
@@ -19142,9 +19682,9 @@
         "https://gasolinabarata.org/precio-gasolina/zaragoza/zaragoza"
       ],
       "clicks": 0,
-      "impressions": 65,
+      "impressions": 67,
       "ctr": 0,
-      "position": 46.85
+      "position": 46.78
     },
     {
       "keys": [
@@ -19482,9 +20022,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/moratalla"
       ],
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 47.75
+      "position": 47.62
     },
     {
       "keys": [
@@ -19669,6 +20209,16 @@
     {
       "keys": [
         "gasolinera cepsa cerca de mí",
+        "https://gasolinabarata.org/marca/cepsa/avila"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "gasolinera cepsa cerca de mí",
         "https://gasolinabarata.org/marca/cepsa/caceres"
       ],
       "clicks": 0,
@@ -19702,9 +20252,9 @@
         "https://gasolinabarata.org/marca/cepsa/madrid"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 7.5
     },
     {
       "keys": [
@@ -19938,6 +20488,16 @@
     },
     {
       "keys": [
+        "gasolinera cerca de mi bp",
+        "https://gasolinabarata.org/marca/bp/ourense"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
         "gasolinera cerca de mi low cost",
         "https://gasolinabarata.org/precio-gasolina/huesca/jaca"
       ],
@@ -20112,9 +20672,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 22
+      "position": 21.4
     },
     {
       "keys": [
@@ -20202,9 +20762,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 22.33
+      "position": 22.21
     },
     {
       "keys": [
@@ -20212,9 +20772,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 22.53
+      "position": 22.38
     },
     {
       "keys": [
@@ -20232,9 +20792,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 9,
       "ctr": 0,
-      "position": 21.83
+      "position": 22.44
     },
     {
       "keys": [
@@ -20242,9 +20802,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 6,
       "ctr": 0,
-      "position": 22
+      "position": 23.67
     },
     {
       "keys": [
@@ -20255,6 +20815,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "keys": [
+        "gasolinera diesel barata cerca de mi",
+        "https://gasolinabarata.org/precio-diesel/gipuzkoa/zarautz"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
     },
     {
       "keys": [
@@ -20672,9 +21242,9 @@
         "https://gasolinabarata.org/marca/gmoil/murcia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 14.5
+      "position": 14
     },
     {
       "keys": [
@@ -20692,9 +21262,9 @@
         "https://gasolinabarata.org/precio-gasolina/salamanca/guijuelo"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 48
+      "position": 49
     },
     {
       "keys": [
@@ -21048,6 +21618,16 @@
     },
     {
       "keys": [
+        "gasolinera low cost cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/malaga/ronda"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
         "gasolinera low cost cerca de mi ubicación",
         "https://gasolinabarata.org/precio-gasolina/alicante/granja-de-rocamora"
       ],
@@ -21179,6 +21759,16 @@
     {
       "keys": [
         "gasolinera low cost cerca de mi ubicación",
+        "https://gasolinabarata.org/precio-gasolina/jaen/lopera"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
+        "gasolinera low cost cerca de mi ubicación",
         "https://gasolinabarata.org/precio-gasolina/leon/ponferrada"
       ],
       "clicks": 0,
@@ -21275,6 +21865,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 12
+    },
+    {
+      "keys": [
+        "gasolinera low cost cerca de mí ubicación diésel",
+        "https://gasolinabarata.org/precio-gasolina/gipuzkoa/eibar"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
     },
     {
       "keys": [
@@ -21645,6 +22245,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "keys": [
+        "gasolinera malaga",
+        "https://gasolinabarata.org/precio-gasolina/malaga/malaga"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13
     },
     {
       "keys": [
@@ -22152,9 +22762,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/moratalla"
       ],
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 21,
       "ctr": 0,
-      "position": 40.4
+      "position": 40.1
     },
     {
       "keys": [
@@ -22245,6 +22855,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "keys": [
+        "gasolinera más barata cerca de mí",
+        "https://gasolinabarata.org/precio-gasolina/arabaalava"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
     },
     {
       "keys": [
@@ -22922,9 +23542,9 @@
         "https://gasolinabarata.org/marca/plenoil/madrid"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.5
+      "position": 8.33
     },
     {
       "keys": [
@@ -22962,9 +23582,9 @@
         "https://gasolinabarata.org/marca/plenoil/madrid"
       ],
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 7.83
+      "position": 7.8
     },
     {
       "keys": [
@@ -23052,9 +23672,9 @@
         "https://gasolinabarata.org/marca/plenoil/madrid"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 9.14
+      "position": 8.75
     },
     {
       "keys": [
@@ -23352,9 +23972,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 33,
       "ctr": 0,
-      "position": 24.93
+      "position": 24.88
     },
     {
       "keys": [
@@ -23472,7 +24092,7 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 26,
       "ctr": 0,
       "position": 19.88
     },
@@ -23482,9 +24102,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 19,
       "ctr": 0,
-      "position": 21.67
+      "position": 21.74
     },
     {
       "keys": [
@@ -23512,9 +24132,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 20.64
+      "position": 21.08
     },
     {
       "keys": [
@@ -23542,9 +24162,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 22
+      "position": 21.43
     },
     {
       "keys": [
@@ -23552,9 +24172,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 19
+      "position": 19.25
     },
     {
       "keys": [
@@ -23842,9 +24462,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 21.91
+      "position": 22.08
     },
     {
       "keys": [
@@ -23862,9 +24482,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 24,
       "ctr": 0,
-      "position": 21
+      "position": 20.75
     },
     {
       "keys": [
@@ -23872,9 +24492,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 18.75
+      "position": 18.2
     },
     {
       "keys": [
@@ -23892,9 +24512,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 21
+      "position": 21.43
     },
     {
       "keys": [
@@ -24132,9 +24752,9 @@
         "https://gasolinabarata.org/precio-gasolina/pontevedra/vigo"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 52.64
+      "position": 52.5
     },
     {
       "keys": [
@@ -24405,6 +25025,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 12
+    },
+    {
+      "keys": [
+        "gasolineras baratas",
+        "https://gasolinabarata.org/precio-gasolina/coruna-a/pontedeume"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
     },
     {
       "keys": [
@@ -24889,6 +25519,16 @@
     {
       "keys": [
         "gasolineras baratas cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/castellon-castello/villarrealvila-real"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "gasolineras baratas cerca de mi",
         "https://gasolinabarata.org/precio-gasolina/ciudad-real/daimiel"
       ],
       "clicks": 0,
@@ -24910,6 +25550,16 @@
       "keys": [
         "gasolineras baratas cerca de mi",
         "https://gasolinabarata.org/precio-gasolina/coruna-a/pino-o"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "gasolineras baratas cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/coruna-a/ribeira"
       ],
       "clicks": 0,
       "impressions": 1,
@@ -25085,6 +25735,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "keys": [
+        "gasolineras baratas cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/teruel/ferreruela-de-huerva"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "keys": [
@@ -25992,9 +26652,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 44.4
+      "position": 44.19
     },
     {
       "keys": [
@@ -26002,9 +26662,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/murcia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 53.2
+      "position": 52.5
     },
     {
       "keys": [
@@ -26208,6 +26868,16 @@
     },
     {
       "keys": [
+        "gasolineras baratas repsol",
+        "https://gasolinabarata.org/marca/repsol/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
         "gasolineras baratas roquetas de mar",
         "https://gasolinabarata.org/precio-gasolina/almeria/roquetas-de-mar"
       ],
@@ -26232,9 +26902,9 @@
         "https://gasolinabarata.org/precio-gasolina/salamanca"
       ],
       "clicks": 0,
-      "impressions": 49,
+      "impressions": 50,
       "ctr": 0,
-      "position": 24.24
+      "position": 24.5
     },
     {
       "keys": [
@@ -26732,9 +27402,9 @@
         "https://gasolinabarata.org/marca/cepsa/alicante"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 15.6
+      "position": 17
     },
     {
       "keys": [
@@ -26935,6 +27605,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "keys": [
+        "gasolineras disa cerca de mí",
+        "https://gasolinabarata.org/marca/disa/santa-cruz-de-tenerife"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12
     },
     {
       "keys": [
@@ -27282,9 +27962,9 @@
         "https://gasolinabarata.org/marca/eroski/bizkaia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 10.6
+      "position": 10.67
     },
     {
       "keys": [
@@ -27848,6 +28528,16 @@
     },
     {
       "keys": [
+        "gasolineras madrid",
+        "https://gasolinabarata.org/precio-gasolina/madrid"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13
+    },
+    {
+      "keys": [
         "gasolineras malaga",
         "https://gasolinabarata.org/precio-gasolina/malaga/malaga"
       ],
@@ -28378,6 +29068,16 @@
     },
     {
       "keys": [
+        "gasolineras precios cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/barcelona/sant-cugat-del-valles"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
         "gasolineras q8",
         "https://gasolinabarata.org/marca/q8"
       ],
@@ -28392,9 +29092,9 @@
         "https://gasolinabarata.org/marca/q8/barcelona"
       ],
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 39,
       "ctr": 0,
-      "position": 50.84
+      "position": 51.18
     },
     {
       "keys": [
@@ -28412,9 +29112,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 14,
       "ctr": 0,
-      "position": 17.4
+      "position": 18.86
     },
     {
       "keys": [
@@ -28892,9 +29592,9 @@
         "https://gasolinabarata.org/marca/gmoil/murcia"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.44
     },
     {
       "keys": [
@@ -28902,9 +29602,9 @@
         "https://gasolinabarata.org/marca/gmoil/murcia"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 8.8
+      "position": 8.91
     },
     {
       "keys": [
@@ -29222,7 +29922,7 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
       "position": 24
     },
@@ -29232,9 +29932,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 22.5
+      "position": 22.8
     },
     {
       "keys": [
@@ -29342,9 +30042,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante"
       ],
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 31,
       "ctr": 0,
-      "position": 32.43
+      "position": 32.52
     },
     {
       "keys": [
@@ -29352,9 +30052,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
-      "position": 56.39
+      "position": 56.38
     },
     {
       "keys": [
@@ -29445,6 +30145,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "keys": [
+        "petroprix",
+        "https://gasolinabarata.org/marca/petroprix/barcelona"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
     },
     {
       "keys": [
@@ -29872,9 +30582,9 @@
         "https://gasolinabarata.org/marca/plenoil/alicante"
       ],
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 52,
       "ctr": 0,
-      "position": 6.86
+      "position": 6.92
     },
     {
       "keys": [
@@ -29902,9 +30612,9 @@
         "https://gasolinabarata.org/marca/plenoil/barcelona"
       ],
       "clicks": 0,
-      "impressions": 59,
+      "impressions": 60,
       "ctr": 0,
-      "position": 9.49
+      "position": 9.48
     },
     {
       "keys": [
@@ -29912,9 +30622,9 @@
         "https://gasolinabarata.org/marca/plenoil/cadiz"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 5.43
+      "position": 5.53
     },
     {
       "keys": [
@@ -29922,9 +30632,9 @@
         "https://gasolinabarata.org/marca/plenoil/castellon-castello"
       ],
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 42,
       "ctr": 0,
-      "position": 6.8
+      "position": 6.83
     },
     {
       "keys": [
@@ -29932,9 +30642,9 @@
         "https://gasolinabarata.org/marca/plenoil/coruna-a"
       ],
       "clicks": 0,
-      "impressions": 48,
+      "impressions": 50,
       "ctr": 0,
-      "position": 5.92
+      "position": 5.94
     },
     {
       "keys": [
@@ -29992,7 +30702,7 @@
         "https://gasolinabarata.org/marca/plenoil/madrid"
       ],
       "clicks": 0,
-      "impressions": 275,
+      "impressions": 276,
       "ctr": 0,
       "position": 7.15
     },
@@ -30002,7 +30712,7 @@
         "https://gasolinabarata.org/marca/plenoil/malaga"
       ],
       "clicks": 0,
-      "impressions": 74,
+      "impressions": 76,
       "ctr": 0,
       "position": 7.14
     },
@@ -30012,7 +30722,7 @@
         "https://gasolinabarata.org/marca/plenoil/murcia"
       ],
       "clicks": 0,
-      "impressions": 111,
+      "impressions": 112,
       "ctr": 0,
       "position": 5.97
     },
@@ -30132,9 +30842,9 @@
         "https://gasolinabarata.org/marca/plenoil/alicante"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 14.33
+      "position": 13.5
     },
     {
       "keys": [
@@ -30212,9 +30922,9 @@
         "https://gasolinabarata.org/marca/plenoil/castellon-castello"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 8.2
+      "position": 8.55
     },
     {
       "keys": [
@@ -30252,9 +30962,9 @@
         "https://gasolinabarata.org/marca/plenoil/madrid"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9.17
+      "position": 8.57
     },
     {
       "keys": [
@@ -30412,9 +31122,9 @@
         "https://gasolinabarata.org/marca/plenoil/madrid"
       ],
       "clicks": 0,
-      "impressions": 133,
+      "impressions": 138,
       "ctr": 0,
-      "position": 7.15
+      "position": 7.1
     },
     {
       "keys": [
@@ -30422,9 +31132,9 @@
         "https://gasolinabarata.org/marca/plenoil/malaga"
       ],
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 33,
       "ctr": 0,
-      "position": 6.38
+      "position": 6.33
     },
     {
       "keys": [
@@ -30472,9 +31182,9 @@
         "https://gasolinabarata.org/marca/plenoil/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 40,
       "ctr": 0,
-      "position": 7.68
+      "position": 7.58
     },
     {
       "keys": [
@@ -30602,9 +31312,9 @@
         "https://gasolinabarata.org/marca/plenoil/almeria"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 7.5
+      "position": 7.33
     },
     {
       "keys": [
@@ -30655,6 +31365,16 @@
       "impressions": 8,
       "ctr": 0,
       "position": 8.5
+    },
+    {
+      "keys": [
+        "plenoil cerca de mí",
+        "https://gasolinabarata.org/marca/plenoil/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
     },
     {
       "keys": [
@@ -30922,9 +31642,9 @@
         "https://gasolinabarata.org/marca/plenoil/lugo"
       ],
       "clicks": 0,
-      "impressions": 56,
+      "impressions": 57,
       "ctr": 0,
-      "position": 10.16
+      "position": 10.09
     },
     {
       "keys": [
@@ -30982,9 +31702,9 @@
         "https://gasolinabarata.org/marca/plenoil/murcia"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 12
+      "position": 7.5
     },
     {
       "keys": [
@@ -31052,9 +31772,9 @@
         "https://gasolinabarata.org/marca/plenoil/ourense"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 11.5
+      "position": 11.4
     },
     {
       "keys": [
@@ -31532,9 +32252,9 @@
         "https://gasolinabarata.org/marca/plenoil/santa-cruz-de-tenerife"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7.67
+      "position": 6.75
     },
     {
       "keys": [
@@ -31702,9 +32422,9 @@
         "https://gasolinabarata.org/marca/plenoil/salamanca"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 10.67
+      "position": 10.6
     },
     {
       "keys": [
@@ -32172,9 +32892,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 21.57
+      "position": 21.53
     },
     {
       "keys": [
@@ -32182,9 +32902,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 24.45
+      "position": 24.58
     },
     {
       "keys": [
@@ -32332,9 +33052,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
-      "position": 33.64
+      "position": 33.55
     },
     {
       "keys": [
@@ -32342,9 +33062,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/murcia"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 56.46
+      "position": 55.93
     },
     {
       "keys": [
@@ -32392,9 +33112,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 6,
       "ctr": 0,
-      "position": 24.67
+      "position": 23.83
     },
     {
       "keys": [
@@ -32402,9 +33122,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 26.57
+      "position": 26.25
     },
     {
       "keys": [
@@ -32430,6 +33150,16 @@
       "keys": [
         "precio de diesel hoy",
         "https://gasolinabarata.org/precio-diesel/alicante/petrer"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "precio de diesel hoy",
+        "https://gasolinabarata.org/precio-diesel/almeria/huercal-overa"
       ],
       "clicks": 0,
       "impressions": 1,
@@ -32642,9 +33372,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 23.75
+      "position": 24
     },
     {
       "keys": [
@@ -32782,9 +33512,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 27.9
+      "position": 27.91
     },
     {
       "keys": [
@@ -33288,6 +34018,26 @@
     },
     {
       "keys": [
+        "precio de la gasolina repsol",
+        "https://gasolinabarata.org/marca/repsol/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 27
+    },
+    {
+      "keys": [
+        "precio de la gasolina repsol hoy",
+        "https://gasolinabarata.org/marca/repsol/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 24
+    },
+    {
+      "keys": [
         "precio de la gasolina sevilla",
         "https://gasolinabarata.org/precio-gasolina/sevilla/sevilla"
       ],
@@ -33695,6 +34445,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "keys": [
+        "precio del diesel hoy",
+        "https://gasolinabarata.org/precio-diesel/gipuzkoa/irun"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
     },
     {
       "keys": [
@@ -34112,9 +34872,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 25.33
+      "position": 25.5
     },
     {
       "keys": [
@@ -34412,9 +35172,9 @@
         "https://gasolinabarata.org/precio-diesel/coruna-a"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 10
+      "position": 10.33
     },
     {
       "keys": [
@@ -34969,6 +35729,16 @@
     {
       "keys": [
         "precio diesel cerca",
+        "https://gasolinabarata.org/precio-diesel/cantabria/castro-urdiales"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "precio diesel cerca",
         "https://gasolinabarata.org/precio-diesel/palencia"
       ],
       "clicks": 0,
@@ -35269,6 +36039,16 @@
     {
       "keys": [
         "precio diesel hoy",
+        "https://gasolinabarata.org/precio-diesel/alicante/pilar-de-la-horadada"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "precio diesel hoy",
         "https://gasolinabarata.org/precio-diesel/alicante/teulada"
       ],
       "clicks": 0,
@@ -35522,9 +36302,9 @@
         "https://gasolinabarata.org/precio-diesel/coruna-a"
       ],
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 27,
       "ctr": 0,
-      "position": 9.77
+      "position": 9.74
     },
     {
       "keys": [
@@ -35852,7 +36632,7 @@
         "https://gasolinabarata.org/precio-diesel/teruel/andorra"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
       "position": 8
     },
@@ -36478,6 +37258,16 @@
     },
     {
       "keys": [
+        "precio diesel osuna",
+        "https://gasolinabarata.org/precio-diesel/sevilla/osuna"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
         "precio diesel ourense",
         "https://gasolinabarata.org/precio-diesel/ourense"
       ],
@@ -36632,7 +37422,7 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
       "position": 24.07
     },
@@ -36989,6 +37779,16 @@
     {
       "keys": [
         "precio diésel hoy",
+        "https://gasolinabarata.org/precio-diesel/almeria"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "precio diésel hoy",
         "https://gasolinabarata.org/precio-diesel/coruna-a/naron"
       ],
       "clicks": 0,
@@ -37050,6 +37850,16 @@
       "keys": [
         "precio diésel hoy",
         "https://gasolinabarata.org/precio-diesel/sevilla/roda-de-andalucia-la"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "precio diésel hoy",
+        "https://gasolinabarata.org/precio-gasolina/asturias/cangas-del-narcea"
       ],
       "clicks": 0,
       "impressions": 1,
@@ -37848,6 +38658,16 @@
     },
     {
       "keys": [
+        "precio gasoil en alcampo hoy",
+        "https://gasolinabarata.org/marca/alcampo/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
         "precio gasoil en avila",
         "https://gasolinabarata.org/precio-diesel/avila"
       ],
@@ -37885,6 +38705,16 @@
       "impressions": 3,
       "ctr": 0,
       "position": 19.33
+    },
+    {
+      "keys": [
+        "precio gasoil en lucena",
+        "https://gasolinabarata.org/precio-gasolina/cordoba/lucena"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 42
     },
     {
       "keys": [
@@ -37942,9 +38772,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 26
+      "position": 25.67
     },
     {
       "keys": [
@@ -38842,9 +39672,9 @@
         "https://gasolinabarata.org/marca/plenoil/lugo"
       ],
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 35,
       "ctr": 0,
-      "position": 9.09
+      "position": 8.97
     },
     {
       "keys": [
@@ -38912,9 +39742,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 25
+      "position": 24.5
     },
     {
       "keys": [
@@ -38942,9 +39772,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 21.2
+      "position": 22
     },
     {
       "keys": [
@@ -39170,6 +40000,16 @@
       "keys": [
         "precio gasoleo",
         "https://gasolinabarata.org/precio-diesel/gipuzkoa/onati"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
+        "precio gasoleo",
+        "https://gasolinabarata.org/precio-diesel/murcia/torre-pacheco"
       ],
       "clicks": 0,
       "impressions": 1,
@@ -39892,9 +40732,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
-      "position": 29.71
+      "position": 29.9
     },
     {
       "keys": [
@@ -39902,9 +40742,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/murcia"
       ],
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 28,
       "ctr": 0,
-      "position": 49.22
+      "position": 49.39
     },
     {
       "keys": [
@@ -39952,9 +40792,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 19
+      "position": 22
     },
     {
       "keys": [
@@ -40449,6 +41289,16 @@
     {
       "keys": [
         "precio gasolina barata",
+        "https://gasolinabarata.org/precio-gasolina/cuenca"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
+        "precio gasolina barata",
         "https://gasolinabarata.org/precio-gasolina/guadalajara"
       ],
       "clicks": 0,
@@ -40632,9 +41482,9 @@
         "https://gasolinabarata.org/precio-gasolina/cadiz"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 29.5
+      "position": 29.67
     },
     {
       "keys": [
@@ -40740,6 +41590,16 @@
       "keys": [
         "precio gasolina cerca",
         "https://gasolinabarata.org/precio-gasolina/madrid/san-fernando-de-henares"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
+        "precio gasolina cerca de mi",
+        "https://gasolinabarata.org/precio-gasolina/almeria/mojonera-la"
       ],
       "clicks": 0,
       "impressions": 1,
@@ -41152,9 +42012,9 @@
         "https://gasolinabarata.org/marca/alcampo/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 22
+      "position": 14.5
     },
     {
       "keys": [
@@ -41185,6 +42045,26 @@
       "impressions": 1,
       "ctr": 0,
       "position": 20
+    },
+    {
+      "keys": [
+        "precio gasolina en alicante hoy",
+        "https://gasolinabarata.org/precio-gasolina/alicante"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 30.5
+    },
+    {
+      "keys": [
+        "precio gasolina en alicante hoy",
+        "https://gasolinabarata.org/precio-gasolina/alicante/alicantealacant"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 48
     },
     {
       "keys": [
@@ -41312,9 +42192,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 23
+      "position": 23.2
     },
     {
       "keys": [
@@ -41355,6 +42235,16 @@
       "impressions": 1,
       "ctr": 0,
       "position": 33
+    },
+    {
+      "keys": [
+        "precio gasolina en valencia",
+        "https://gasolinabarata.org/precio-gasolina/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 36
     },
     {
       "keys": [
@@ -41662,9 +42552,9 @@
         "https://gasolinabarata.org/precio-gasolina/ciudad-real"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 10.5
+      "position": 9.33
     },
     {
       "keys": [
@@ -41839,12 +42729,32 @@
     {
       "keys": [
         "precio gasolina hoy",
+        "https://gasolinabarata.org/precio-gasolina/sevilla/aguadulce"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "precio gasolina hoy",
         "https://gasolinabarata.org/precio-gasolina/tarragona"
       ],
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 3
+    },
+    {
+      "keys": [
+        "precio gasolina hoy",
+        "https://gasolinabarata.org/precio-gasolina/valencia-valencia/saguntosagunt"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
     },
     {
       "keys": [
@@ -42332,9 +43242,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 26.57
+      "position": 26.5
     },
     {
       "keys": [
@@ -42732,9 +43642,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia"
       ],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
-      "position": 29.68
+      "position": 29.55
     },
     {
       "keys": [
@@ -42742,9 +43652,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/murcia"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 49.77
+      "position": 49.57
     },
     {
       "keys": [
@@ -43182,9 +44092,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 27
+      "position": 26.5
     },
     {
       "keys": [
@@ -43442,9 +44352,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 23
+      "position": 22.5
     },
     {
       "keys": [
@@ -43712,9 +44622,19 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 21.89
+      "position": 22.1
+    },
+    {
+      "keys": [
+        "precio gasolina zamora",
+        "https://gasolinabarata.org/precio-gasolina/zamora"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 24
     },
     {
       "keys": [
@@ -43782,9 +44702,9 @@
         "https://gasolinabarata.org/marca/alcampo/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 20
+      "position": 17.8
     },
     {
       "keys": [
@@ -43869,6 +44789,16 @@
     {
       "keys": [
         "precio gasolinera plenoil",
+        "https://gasolinabarata.org/marca/plenoil/granada"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "precio gasolinera plenoil",
         "https://gasolinabarata.org/marca/plenoil/valencia-valencia"
       ],
       "clicks": 0,
@@ -43892,9 +44822,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 22.75
+      "position": 22.6
     },
     {
       "keys": [
@@ -43912,6 +44842,16 @@
         "https://gasolinabarata.org/marca/repsol/murcia"
       ],
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "keys": [
+        "precio gasolinera repsol más cercana",
+        "https://gasolinabarata.org/marca/repsol/pontevedra"
+      ],
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 11
@@ -43919,7 +44859,7 @@
     {
       "keys": [
         "precio gasolinera repsol más cercana",
-        "https://gasolinabarata.org/marca/repsol/pontevedra"
+        "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
       "impressions": 1,
@@ -44792,9 +45732,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 26.17
+      "position": 26.14
     },
     {
       "keys": [
@@ -44958,6 +45898,16 @@
     },
     {
       "keys": [
+        "precios de la gasolina en madrid",
+        "https://gasolinabarata.org/precio-gasolina/madrid"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 40
+    },
+    {
+      "keys": [
         "precios de la gasolina en tenerife",
         "https://gasolinabarata.org/precio-gasolina/santa-cruz-de-tenerife"
       ],
@@ -45095,6 +46045,16 @@
       "impressions": 2,
       "ctr": 0,
       "position": 27.5
+    },
+    {
+      "keys": [
+        "precios easygas",
+        "https://gasolinabarata.org/marca/easygas/bizkaia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 24
     },
     {
       "keys": [
@@ -45618,6 +46578,16 @@
     },
     {
       "keys": [
+        "precios gasolina valencia",
+        "https://gasolinabarata.org/precio-gasolina/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 42
+    },
+    {
+      "keys": [
         "precios gasolina valladolid",
         "https://gasolinabarata.org/precio-gasolina/valladolid"
       ],
@@ -46132,9 +47102,9 @@
         "https://gasolinabarata.org/marca/plenoil/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.67
+      "position": 8.5
     },
     {
       "keys": [
@@ -46252,9 +47222,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante"
       ],
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 17,
       "ctr": 0,
-      "position": 61.31
+      "position": 60.94
     },
     {
       "keys": [
@@ -46262,9 +47232,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 74.67
+      "position": 74.92
     },
     {
       "keys": [
@@ -46278,13 +47248,23 @@
     },
     {
       "keys": [
+        "próxima gasolinera cepsa desde mi ubicación",
+        "https://gasolinabarata.org/marca/cepsa/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 57
+    },
+    {
+      "keys": [
         "próxima gasolinera repsol",
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 18,
       "ctr": 0,
-      "position": 17.57
+      "position": 16.5
     },
     {
       "keys": [
@@ -46372,9 +47352,9 @@
         "https://gasolinabarata.org/marca/repsol/alicante"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 60.56
+      "position": 60.63
     },
     {
       "keys": [
@@ -46392,9 +47372,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante"
       ],
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 32,
       "ctr": 0,
-      "position": 32.55
+      "position": 32.5
     },
     {
       "keys": [
@@ -46402,9 +47382,9 @@
         "https://gasolinabarata.org/precio-gasolina/alicante/alicantealacant"
       ],
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 33,
       "ctr": 0,
-      "position": 64.69
+      "position": 64.82
     },
     {
       "keys": [
@@ -46415,6 +47395,16 @@
       "impressions": 9,
       "ctr": 0,
       "position": 62.22
+    },
+    {
+      "keys": [
+        "repostar barato cartagena",
+        "https://gasolinabarata.org/precio-diesel/murcia/cartagena"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 63
     },
     {
       "keys": [
@@ -46432,9 +47422,9 @@
         "https://gasolinabarata.org/precio-diesel/murcia"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 23.17
+      "position": 23
     },
     {
       "keys": [
@@ -46442,9 +47432,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia"
       ],
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 30,
       "ctr": 0,
-      "position": 36.55
+      "position": 37.07
     },
     {
       "keys": [
@@ -46452,9 +47442,9 @@
         "https://gasolinabarata.org/precio-gasolina/murcia/murcia"
       ],
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 59.16
+      "position": 59.5
     },
     {
       "keys": [
@@ -46472,9 +47462,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 17,
       "ctr": 0,
-      "position": 32.07
+      "position": 38.76
     },
     {
       "keys": [
@@ -46562,9 +47552,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 18,
       "ctr": 0,
-      "position": 22.33
+      "position": 22.39
     },
     {
       "keys": [
@@ -46572,9 +47562,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 20.4
+      "position": 20.18
     },
     {
       "keys": [
@@ -46602,9 +47592,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 20,
       "ctr": 0,
-      "position": 19.38
+      "position": 19.7
     },
     {
       "keys": [
@@ -46642,9 +47632,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 27
+      "position": 26.25
     },
     {
       "keys": [
@@ -46662,9 +47652,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 26.17
+      "position": 26.14
     },
     {
       "keys": [
@@ -46692,9 +47682,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 27
+      "position": 28.2
     },
     {
       "keys": [
@@ -46702,9 +47692,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 22
+      "position": 22.13
     },
     {
       "keys": [
@@ -46749,12 +47739,22 @@
     {
       "keys": [
         "repsol gasolinera cercana",
+        "https://gasolinabarata.org/marca/repsol/murcia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30
+    },
+    {
+      "keys": [
+        "repsol gasolinera cercana",
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 9,
       "ctr": 0,
-      "position": 23
+      "position": 23.44
     },
     {
       "keys": [
@@ -46763,6 +47763,16 @@
       ],
       "clicks": 0,
       "impressions": 2,
+      "ctr": 0,
+      "position": 18
+    },
+    {
+      "keys": [
+        "repsol gasolinera mas cercana",
+        "https://gasolinabarata.org/marca/repsol/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 18
     },
@@ -46932,9 +47942,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 13.6
+      "position": 14.33
     },
     {
       "keys": [
@@ -46942,9 +47952,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 18.17
+      "position": 17.86
     },
     {
       "keys": [
@@ -46952,9 +47962,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 18,
       "ctr": 0,
-      "position": 19.53
+      "position": 19.78
     },
     {
       "keys": [
@@ -46962,9 +47972,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 15.38
+      "position": 15.79
     },
     {
       "keys": [
@@ -47092,9 +48102,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 27.4
+      "position": 27.17
     },
     {
       "keys": [
@@ -47235,6 +48245,26 @@
       "impressions": 1,
       "ctr": 0,
       "position": 47
+    },
+    {
+      "keys": [
+        "servicio repsol",
+        "https://gasolinabarata.org/marca/repsol/valencia-valencia"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 30
+    },
+    {
+      "keys": [
+        "shell baeza",
+        "https://gasolinabarata.org/marca/shell"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 30
     },
     {
       "keys": [
@@ -47492,9 +48522,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 28.67
+      "position": 28.5
     },
     {
       "keys": [
@@ -47502,9 +48532,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 21.25
+      "position": 21.6
     },
     {
       "keys": [
@@ -47512,9 +48542,9 @@
         "https://gasolinabarata.org/marca/repsol/valencia-valencia"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 5,
       "ctr": 0,
-      "position": 21.5
+      "position": 24
     },
     {
       "keys": [
@@ -47792,9 +48822,9 @@
         "https://gasolinabarata.org/marca/repsol/tarragona"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7
+      "position": 6.5
     },
     {
       "keys": [
