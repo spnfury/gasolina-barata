@@ -8,6 +8,8 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import AffiliateCta from '@/components/AffiliateCta';
 import SmartDownloadButton from '@/components/SmartDownloadButton';
 import { getBrand, collectBrandStations, brandProvinces, SUPPORTED_BRANDS } from '@/lib/brands';
+import { fechaCorta, precioL, ahorroDeposito, nombreCorto, elegirDescripcion, rotuloCorto } from '@/lib/seo-meta';
+import RadarGasLiveCta from '@/components/RadarGasLiveCta';
 
 export const dynamicParams = false;
 
@@ -30,27 +32,51 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const provNombre = provinceName(provincia);
     if (!brand || !provNombre) return { title: 'No encontrado' };
 
-    const prov = tc(provNombre);
-    const stations = collectBrandStations(locationsData as any, brand, provincia);
-    const cheapest = stations
-        .map((s) => s.precio95)
-        .filter((p): p is number => p != null && p > 0)
-        .sort((a, b) => a - b)[0];
-    const cheapStr = fmt(cheapest ?? null);
+    const prov = nombreCorto(provNombre);
+    const stations = collectBrandStations(locationsData as any, brand, provincia)
+        .filter((s) => s.precio95 != null && s.precio95 > 0)
+        .sort((a, b) => (a.precio95 as number) - (b.precio95 as number));
+    const cheapest = stations[0];
+    const cheapStr = precioL(cheapest?.precio95 ?? null);
+    const fecha = fechaCorta(locationsData);
+    const avgBrand = stations.length
+        ? stations.reduce((a, s) => a + (s.precio95 as number), 0) / stations.length
+        : 0;
+    const ahorro = cheapest ? ahorroDeposito(avgBrand, cheapest.precio95) : null;
 
-    const title = cheapStr
-        ? `Gasolineras ${brand.name} baratas en ${prov}: desde ${cheapStr}€/L`
-        : `Gasolineras ${brand.name} baratas en ${prov} hoy`;
-    const description = cheapStr
-        ? `Las gasolineras ${brand.name} más baratas de ${prov}, desde ${cheapStr}€/L en gasolina 95. Precios oficiales actualizados hoy. Compara y ahorra.`
-        : `Precios de las gasolineras ${brand.name} en ${prov}. Compara gasolina 95 y diésel hoy y encuentra la más barata cerca de ti.`;
+    const candidatos = cheapStr
+        ? [
+              `${brand.name} ${prov}: desde ${cheapStr} hoy (${fecha})`,
+              `${brand.name} ${prov}: desde ${cheapStr} (${fecha})`,
+              `${brand.name} ${prov} desde ${cheapStr}`,
+              `${brand.name}: desde ${cheapStr} (${fecha})`,
+          ]
+        : [`Gasolineras ${brand.name} baratas en ${prov} hoy`];
+    const title = { absolute: candidatos.find((t) => t.length <= 62) ?? candidatos[candidatos.length - 1] };
+
+    let description: string;
+    if (cheapStr && cheapest) {
+        const donde = nombreCorto(cheapest.localidad);
+        const est = rotuloCorto(cheapest.rotulo);
+        const ahorroTxt = ahorro ? ` Ahorra hasta ${ahorro} por depósito de 50 L frente a la media ${brand.name}.` : '';
+        description = elegirDescripcion([
+            `${brand.name} más barata de ${prov} hoy ${fecha}: ${est} en ${donde}, a ${cheapStr} (gasolina 95).${ahorroTxt}`,
+            `${brand.name} más barata de ${prov} hoy ${fecha}: ${est} en ${donde}, a ${cheapStr}.${ahorroTxt}`,
+            `${brand.name} más barata de ${prov} hoy ${fecha}: ${donde}, a ${cheapStr}.${ahorroTxt}`,
+            `${brand.name} más barata de ${prov} hoy ${fecha}, a ${cheapStr}.${ahorroTxt}`,
+            `${brand.name} en ${prov} hoy ${fecha}: desde ${cheapStr}.`,
+        ]);
+    } else {
+        description = `Precios de las gasolineras ${brand.name} en ${prov}. Compara gasolina 95 y diésel hoy y encuentra la más barata cerca de ti.`;
+    }
+    const ogTitle = typeof title === 'string' ? title : title.absolute;
 
     return {
         title,
         description,
         alternates: { canonical: `https://gasolinabarata.org/marca/${slug}/${provincia}` },
         openGraph: {
-            title,
+            title: ogTitle,
             description,
             type: 'website',
             locale: 'es_ES',
@@ -226,6 +252,9 @@ export default async function BrandProvincePage({ params }: PageProps) {
                         </tbody>
                     </table>
                 </div>
+
+                {/* Enlace útil a RadarGas: mapa en vivo y alertas de precio */}
+                <RadarGasLiveCta place={prov} />
 
                 <AffiliateCta place={prov} />
 

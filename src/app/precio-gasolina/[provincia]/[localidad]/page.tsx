@@ -13,6 +13,8 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import styles from '@/components/Seo.module.css';
 import MapWrapper from '@/components/MapWrapper';
 import Navbar from '@/components/Navbar';
+import { fechaCorta, fechaNumerica, precioL, ahorroDeposito, nombreCorto, elegirDescripcion, rotuloCorto } from '@/lib/seo-meta';
+import RadarGasLiveCta from '@/components/RadarGasLiveCta';
 
 // Solo servir rutas pre-generadas; cualquier slug desconocido → 404 instantáneo
 export const dynamicParams = false;
@@ -29,38 +31,64 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
     if (!town || !loc) return { title: 'No encontrado' };
 
-    // Precio vivo en el SERP → dispara CTR. Datos ya en locations.json.
-    const fmt = (n: number) => (n > 0 ? n.toFixed(3).replace('.', ',') : null);
-    const tc = (s: string) =>
-        s.toLowerCase().replace(/(^|[\s(/-])([a-záéíóúñ])/g, (_, p, c) => p + c.toUpperCase());
-    const provName = tc(loc.nombreProvincia);
-    const g95 = fmt(town.precioGasolina95);
-    const diesel = fmt(town.precioDiesel);
-    const cheapest = (town.top5 || [])
-        .map((s: any) => (s.precio95 != null ? s.precio95 : s.precioDiesel))
-        .filter((p: any) => p != null)
-        .sort((a: number, b: number) => a - b)[0];
-    const cheapStr = fmt(cheapest) || g95;
-    const cheapName = town.top5?.[0]?.rotulo;
+    // Precio mínimo real de la localidad + fecha de los datos en el SERP → CTR
+    const nombre = nombreCorto(town.nombre);
+    const provName = nombreCorto(loc.nombreProvincia);
+    const top = (town.top5 || []).filter((s: any) => s.precio95 != null && s.precio95 > 0);
+    const cheapest = top.length ? top.reduce((m: any, s: any) => (s.precio95 < m.precio95 ? s : m), top[0]) : null;
+    const minPrecio: number | null = cheapest ? cheapest.precio95 : (town.precioGasolina95 > 0 ? town.precioGasolina95 : null);
+    const cheapStr = precioL(minPrecio);
+    const cheapName = cheapest?.rotulo;
+    const mediaStr = precioL(town.precioGasolina95);
+    const dieselStr = precioL(town.precioDiesel);
+    const fecha = fechaCorta(data);
+    const ahorro = minPrecio ? ahorroDeposito(town.precioGasolina95, minPrecio) : null;
 
-    const title = cheapStr
-        ? `Gasolina barata en ${town.nombre}: ${cheapStr}€/L hoy | Diésel y 95`
-        : `Gasolina barata en ${town.nombre} hoy | Precios Diésel y 95`;
-    const description =
-        cheapStr && g95 && diesel
-            ? `Gasolinera más barata en ${town.nombre} (${provName})${cheapName ? `: ${cheapName}` : ''} a ${cheapStr}€/L. Gasolina 95 a ${g95}€ y diésel a ${diesel}€, actualizado hoy. Compara todas y ahorra.`
-            : `Descubre las gasolineras más baratas en ${town.nombre} (${loc.nombreProvincia}). Consulta la evolución del precio de la gasolina 95 y diésel hoy para ahorrar en tu ruta.`;
+    const candidatos = cheapStr
+        ? [
+              `Gasolina barata en ${nombre}: desde ${cheapStr} hoy (${fecha})`,
+              `Gasolina en ${nombre}: desde ${cheapStr} hoy (${fecha})`,
+              `${nombre}: gasolina desde ${cheapStr} hoy (${fecha})`,
+              `${nombre}: desde ${cheapStr} (${fecha})`,
+              `${nombre.split(/[,-]/)[0].trim()}: desde ${cheapStr} (${fecha})`,
+              `${nombre.split(/[,-]| de | del /)[0].trim()}: desde ${cheapStr} (${fecha})`,
+          ]
+        : [
+              `Gasolina barata en ${nombre} hoy | Precios Diésel y 95`,
+              `Gasolina barata en ${nombre} hoy`,
+              `Gasolina barata en ${nombre.split(/[,-]/)[0].trim()} hoy`,
+          ];
+    const ogTitle = candidatos.find((t) => t.length <= 62) ?? candidatos[candidatos.length - 1];
+
+    let description: string;
+    if (cheapStr) {
+        const lugar = `${nombre}${provName !== nombre ? ` (${provName})` : ''}`;
+        const est = cheapName ? rotuloCorto(cheapName) : '';
+        const ahorroTxt = ahorro
+            ? ` Ahorra hasta ${ahorro} por depósito de 50 L frente a la media local.`
+            : mediaStr ? ` Media local: ${mediaStr}.` : '';
+        const dieselTxt = dieselStr ? ` Diésel desde ${dieselStr}.` : '';
+        description = elegirDescripcion([
+            `Gasolinera más barata en ${lugar} hoy ${fecha}${est ? `: ${est}` : ''}, a ${cheapStr} la gasolina 95.${ahorroTxt}${dieselTxt}`,
+            `Gasolinera más barata en ${lugar} hoy ${fecha}${est ? `: ${est}` : ''}, a ${cheapStr} la gasolina 95.${ahorroTxt}`,
+            `La más barata en ${nombre} hoy ${fecha}${est ? `: ${est}` : ''}, a ${cheapStr}.${ahorroTxt}`,
+            `La más barata en ${nombre} hoy ${fecha}, a ${cheapStr}.${ahorroTxt}`,
+            `Gasolina en ${nombre} hoy ${fecha}: desde ${cheapStr}.`,
+        ]);
+    } else {
+        description = `Descubre las gasolineras más baratas en ${town.nombre} (${loc.nombreProvincia}). Consulta la evolución del precio de la gasolina 95 y diésel hoy para ahorrar en tu ruta.`;
+    }
 
     // Páginas thin (<=1 estación): noindex para no lastrar la calidad global (AdSense)
     const isThin = !town.top5 || town.top5.length <= 1;
 
     return {
-        title,
+        title: { absolute: ogTitle },
         description,
         ...(isThin ? { robots: { index: false, follow: true } } : {}),
         alternates: { canonical: `https://gasolinabarata.org/precio-gasolina/${provincia}/${localidad}` },
         openGraph: {
-            title,
+            title: ogTitle,
             description,
             type: 'article',
             locale: 'es_ES',
@@ -69,7 +97,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         },
         twitter: {
             card: 'summary_large_image',
-            title,
+            title: ogTitle,
             description,
         },
     };
@@ -183,7 +211,7 @@ export default async function LocalidadPage({ params }: PageProps) {
                     ]} />
                     <div className="rg-hero-badge" style={{ marginBottom: '16px' }}>
                         <span className="dot" />
-                        Actualizado el {new Date((locationsData as any).lastUpdated).toLocaleDateString()}
+                        Actualizado el {fechaNumerica((locationsData as any).lastUpdated)}
                     </div>
                     <h1>Gasolina barata en <span className="green">{townData.nombre}</span>: Precios hoy</h1>
                     <p className="blog-hero-sub">
@@ -225,6 +253,9 @@ export default async function LocalidadPage({ params }: PageProps) {
 
                 {/* 2. Ofertas afiliadas (monetización — solo renderiza si hay URLs env) */}
                 <AffiliateCta place={townData.nombre} />
+
+                {/* Enlace útil a RadarGas: mapa en vivo y alertas de precio */}
+                <RadarGasLiveCta place={townData.nombre} />
 
                 {/* 3. CTA Descarga app (secundario) */}
                 <AppDownloadCta locationName={townData.nombre} placement="localidad" />

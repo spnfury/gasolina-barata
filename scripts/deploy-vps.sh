@@ -11,7 +11,32 @@ echo "==> Cargando entorno"
 cd "$SRC"
 
 echo "==> git pull"
-sudo -u jenkins git pull --ff-only origin master
+# Cambios locales del servidor (modelos Groq, Plausible, ads.txt...) guardados en stash
+# antes del pull para que git pull --ff-only no aborte si el remoto toca esos ficheros,
+# y reaplicados justo despues. Si la reaplicacion choca, se para sin perder nada.
+GB_STASHED=0
+if ! sudo -u jenkins git diff --quiet -- . ":(exclude)scripts/deploy-vps.sh" || ! sudo -u jenkins git diff --cached --quiet -- . ":(exclude)scripts/deploy-vps.sh"; then
+    # No se guarda en stash el propio deploy-vps.sh: bash lo sigue leyendo mientras se ejecuta.
+    sudo -u jenkins git stash push -m "deploy-vps: cambios locales antes del pull $(date -u +%FT%TZ)" -- . ":(exclude)scripts/deploy-vps.sh"
+    GB_STASHED=1
+    echo "   cambios locales guardados en stash"
+fi
+if ! sudo -u jenkins git pull --ff-only origin master; then
+    echo "git pull fallo"
+    if [ "$GB_STASHED" = 1 ]; then
+        sudo -u jenkins git stash pop || echo "   AVISO: no se pudieron reaplicar los cambios locales; siguen en git stash"
+    fi
+    exit 1
+fi
+if [ "$GB_STASHED" = 1 ]; then
+    if ! sudo -u jenkins git stash pop; then
+        echo "   ERROR: conflicto al reaplicar los cambios locales del servidor; siguen guardados en git stash"
+        sudo -u jenkins git status --short
+        exit 1
+    fi
+    echo "   cambios locales reaplicados"
+fi
+sudo -u jenkins git stash list | head -5
 
 echo "==> npm ci"
 sudo -u jenkins npm ci --no-audit --no-fund

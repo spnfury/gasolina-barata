@@ -8,6 +8,8 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import SmartDownloadButton from '@/components/SmartDownloadButton';
 import Navbar from '@/components/Navbar';
 import AffiliateCta from '@/components/AffiliateCta';
+import { fechaCorta, precioL, ahorroDeposito, nombreCorto, estacionMasBarata, elegirDescripcion, rotuloCorto } from '@/lib/seo-meta';
+import RadarGasLiveCta from '@/components/RadarGasLiveCta';
 
 // Solo servir rutas pre-generadas; cualquier slug desconocido → 404 instantáneo
 export const dynamicParams = false;
@@ -20,28 +22,50 @@ export async function generateMetadata(
     const loc = data.locations.find((l: any) => l.provincia === provincia);
     if (!loc) return { title: 'No encontrado' };
 
-    // Precio medio provincial en el SERP → CTR
-    const fmt = (n: number) => (n > 0 ? n.toFixed(3).replace('.', ',') : null);
-    const tc = (s: string) =>
-        s.toLowerCase().replace(/(^|[\s(/-])([a-záéíóúñ])/g, (_, p, c) => p + c.toUpperCase());
-    const prov = tc(loc.nombreProvincia);
-    const g95 = fmt(loc.precioMedioGasolina95);
-    const diesel = fmt(loc.precioMedioDiesel);
+    // Precio mínimo real de la provincia + fecha de los datos en el SERP → CTR
+    const prov = nombreCorto(loc.nombreProvincia);
+    const min = estacionMasBarata(loc.localidades);
+    const cheapStr = precioL(min?.precio ?? null);
+    const mediaStr = precioL(loc.precioMedioGasolina95);
+    const dieselStr = precioL(loc.precioMedioDiesel);
+    const fecha = fechaCorta(data);
+    const ahorro = min ? ahorroDeposito(loc.precioMedioGasolina95, min.precio) : null;
 
-    const title = g95
-        ? `Gasolina barata en ${prov}: 95 a ${g95}€/L hoy`
-        : `Gasolina barata en ${prov} hoy | Gasolineras más económicas`;
-    const description =
-        g95 && diesel
-            ? `Precio medio de la gasolina 95 en ${prov}: ${g95}€/L y diésel ${diesel}€/L, actualizado hoy. Encuentra las gasolineras más baratas por localidad y ahorra.`
-            : `Descubre dónde echar gasolina barata en la provincia de ${prov}. Compara precios de gasolina 95 y diésel hoy y ahorra en tu repostaje.`;
+    const candidatos = cheapStr
+        ? [
+              `Gasolina barata en ${prov}: desde ${cheapStr} hoy (${fecha})`,
+              `Gasolina en ${prov}: desde ${cheapStr} hoy (${fecha})`,
+              `${prov}: gasolina desde ${cheapStr} hoy (${fecha})`,
+              `${prov}: desde ${cheapStr} (${fecha})`,
+          ]
+        : [`Gasolina barata en ${prov} hoy | Gasolineras más económicas`];
+    const ogTitle = candidatos.find((t) => t.length <= 62) ?? candidatos[candidatos.length - 1];
+
+    let description: string;
+    if (cheapStr && min) {
+        const donde = nombreCorto(min.localidad);
+        const est = rotuloCorto(min.rotulo);
+        const ahorroTxt = ahorro
+            ? ` Ahorra hasta ${ahorro} por depósito de 50 L frente a la media provincial.`
+            : mediaStr ? ` Media provincial: ${mediaStr}.` : '';
+        const dieselTxt = dieselStr ? ` Diésel medio: ${dieselStr}.` : '';
+        description = elegirDescripcion([
+            `Gasolinera más barata de ${prov} hoy ${fecha}: ${est} en ${donde}, a ${cheapStr} la gasolina 95.${ahorroTxt}${dieselTxt}`,
+            `Gasolinera más barata de ${prov} hoy ${fecha}: ${est} en ${donde}, a ${cheapStr} la gasolina 95.${ahorroTxt}`,
+            `La más barata de ${prov} hoy ${fecha}: ${est} en ${donde}, a ${cheapStr}.${ahorroTxt}`,
+            `La más barata de ${prov} hoy ${fecha}: ${donde}, a ${cheapStr}.${ahorroTxt}`,
+            `Gasolina en ${prov} hoy ${fecha}: desde ${cheapStr}.${ahorroTxt}`,
+        ]);
+    } else {
+        description = `Descubre dónde echar gasolina barata en la provincia de ${prov}. Compara precios de gasolina 95 y diésel hoy y ahorra en tu repostaje.`;
+    }
 
     return {
-        title,
+        title: { absolute: ogTitle },
         description,
         alternates: { canonical: `https://gasolinabarata.org/precio-gasolina/${provincia}` },
         openGraph: {
-            title,
+            title: ogTitle,
             description,
             type: 'website',
             locale: 'es_ES',
@@ -50,7 +74,7 @@ export async function generateMetadata(
         },
         twitter: {
             card: 'summary_large_image',
-            title,
+            title: ogTitle,
             description,
         },
     };
@@ -175,6 +199,9 @@ export default async function ProvinciaPage({ params }: { params: Promise<{ prov
                         </Link>
                     ))}
                 </div>
+
+                {/* Enlace útil a RadarGas: mapa en vivo y alertas de precio */}
+                <RadarGasLiveCta place={location.nombreProvincia} />
 
                 <AppDownloadCta locationName={location.nombreProvincia} placement="provincia" />
             </main>

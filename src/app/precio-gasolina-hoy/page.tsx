@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import locationsData from '@/data/locations.json';
+import { fechaCorta, precioL, ahorroDeposito, nombreCorto, estacionMasBarata, elegirDescripcion, rotuloCorto } from '@/lib/seo-meta';
 
 const eur = (n: number) => (n > 0 ? n.toFixed(3).replace('.', ',') : '-');
 const tc = (s: string) =>
@@ -14,12 +15,47 @@ function nationalToday() {
     return h.length ? h[h.length - 1] : { precioGasolina95: 0, precioDiesel: 0 };
 }
 
-export const metadata: Metadata = {
-    title: 'Precio de la gasolina hoy en España: 95 y diésel actualizado',
-    description: `Precio medio de la gasolina 95 y el diésel hoy en España, actualizado con datos oficiales del MITECO. Consulta las provincias más baratas y caras para repostar.`,
-    alternates: { canonical: 'https://gasolinabarata.org/precio-gasolina-hoy' },
-    robots: { index: true, follow: true },
-};
+function metadataHoy(): { title: string; description: string } {
+    const data = locationsData as any;
+    const nat = nationalToday();
+    const fecha = fechaCorta(data);
+    const todas = (data.locations || []).flatMap((p: any) => p.localidades || []);
+    const min = estacionMasBarata(todas);
+    const minStr = precioL(min?.precio ?? null);
+    const mediaStr = precioL(nat.precioGasolina95);
+    const dieselStr = precioL(nat.precioDiesel);
+    const title = minStr
+        ? `Precio gasolina hoy ${fecha}: desde ${minStr} en España`
+        : 'Precio de la gasolina hoy en España: 95 y diésel actualizado';
+    let description: string;
+    if (minStr && min) {
+        const donde = nombreCorto(min.localidad);
+        const est = rotuloCorto(min.rotulo);
+        const ahorro = ahorroDeposito(nat.precioGasolina95, min.precio);
+        const mediaTxt = mediaStr ? ` Media nacional: ${mediaStr}.` : '';
+        const ahorroTxt = ahorro ? ` Hasta ${ahorro} menos por depósito de 50 L.` : '';
+        const dieselTxt = dieselStr ? ` Diésel medio: ${dieselStr}.` : '';
+        description = elegirDescripcion([
+            `Gasolina 95 más barata de España hoy ${fecha}: ${est} en ${donde}, a ${minStr}.${mediaTxt}${ahorroTxt}${dieselTxt}`,
+            `Gasolina 95 más barata de España hoy ${fecha}: ${est} en ${donde}, a ${minStr}.${mediaTxt}${ahorroTxt}`,
+            `La gasolina 95 más barata hoy ${fecha}: ${donde}, a ${minStr}.${mediaTxt}${ahorroTxt}`,
+            `Precio gasolina hoy ${fecha}: desde ${minStr}.${mediaTxt}`,
+        ]);
+    } else {
+        description = `Precio medio de la gasolina 95 y el diésel hoy en España, actualizado con datos oficiales del MITECO. Consulta las provincias más baratas y caras para repostar.`;
+    }
+    return { title, description };
+}
+
+export function generateMetadata(): Metadata {
+    const { title, description } = metadataHoy();
+    return {
+        title: { absolute: title },
+        description,
+        alternates: { canonical: 'https://gasolinabarata.org/precio-gasolina-hoy' },
+        robots: { index: true, follow: true },
+    };
+}
 
 export default function PrecioHoyPage() {
     const data = locationsData as any;
@@ -60,7 +96,7 @@ export default function PrecioHoyPage() {
                     />
                     <h1>Precio de la gasolina <span className="green">hoy</span> en España</h1>
                     <p className="blog-hero-sub">
-                        Media nacional actualizada con datos oficiales del MITECO, el {new Date(nat.date || Date.parse(data.lastUpdated)).toLocaleDateString('es-ES')}.
+                        Media nacional actualizada con datos oficiales del MITECO, el {new Date(nat.date || Date.parse(data.lastUpdated)).toLocaleDateString('es-ES', { timeZone: 'Europe/Madrid' })}.
                     </p>
                 </div>
             </header>

@@ -6,7 +6,9 @@ import locationsData from '@/data/locations.json';
 import Navbar from '@/components/Navbar';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import SmartDownloadButton from '@/components/SmartDownloadButton';
-import { SUPPORTED_BRANDS, brandProvinces } from '@/lib/brands';
+import { SUPPORTED_BRANDS, brandProvinces, collectBrandStations } from '@/lib/brands';
+import { fechaCorta, precioL, ahorroDeposito, nombreCorto, elegirDescripcion, rotuloCorto } from '@/lib/seo-meta';
+import RadarGasLiveCta from '@/components/RadarGasLiveCta';
 
 export async function generateMetadata(
     { params }: { params: Promise<{ slug: string }> }
@@ -15,15 +17,40 @@ export async function generateMetadata(
     const brand = SUPPORTED_BRANDS.find(b => b.slug === slug);
     if (!brand) return { title: 'No encontrado' };
 
-    const title = `Gasolina barata en ${brand.name} hoy | Precios y gasolineras más económicas`;
-    const description = `Descubre cuáles son las gasolineras ${brand.name} más baratas de España hoy. Compara precios del diésel y la gasolina 95 y ahorra en tu ruta preferida.`;
+    const stations = collectBrandStations(locationsData as any, brand)
+        .filter((s) => s.precio95 != null && s.precio95 > 0)
+        .sort((a, b) => (a.precio95 as number) - (b.precio95 as number));
+    const cheapest = stations[0];
+    const cheapStr = precioL(cheapest?.precio95 ?? null);
+    const fecha = fechaCorta(locationsData);
+    const avg = stations.length ? stations.reduce((a, s) => a + (s.precio95 as number), 0) / stations.length : 0;
+    const ahorro = cheapest ? ahorroDeposito(avg, cheapest.precio95) : null;
+
+    const candidatos = cheapStr
+        ? [
+              `${brand.name}: gasolina desde ${cheapStr} hoy (${fecha})`,
+              `${brand.name}: desde ${cheapStr} hoy (${fecha})`,
+              `${brand.name} desde ${cheapStr} (${fecha})`,
+          ]
+        : [`Gasolina barata en ${brand.name} hoy | Precios y gasolineras más económicas`];
+    const ogTitle = candidatos.find((t) => t.length <= 62) ?? candidatos[candidatos.length - 1];
+    const title = { absolute: ogTitle };
+    const ahorroTxt = ahorro ? ` Ahorra hasta ${ahorro} por depósito de 50 L frente a la media ${brand.name}.` : '';
+    const description = cheapStr && cheapest
+        ? elegirDescripcion([
+              `${brand.name} más barata de España hoy ${fecha}: ${rotuloCorto(cheapest.rotulo)} en ${nombreCorto(cheapest.localidad)} (${nombreCorto(cheapest.provincia)}), a ${cheapStr}.${ahorroTxt}`,
+              `${brand.name} más barata de España hoy ${fecha}: ${nombreCorto(cheapest.localidad)} (${nombreCorto(cheapest.provincia)}), a ${cheapStr}.${ahorroTxt}`,
+              `${brand.name} más barata de España hoy ${fecha}, a ${cheapStr}.${ahorroTxt}`,
+              `${brand.name} hoy ${fecha}: desde ${cheapStr}.`,
+          ])
+        : `Descubre cuáles son las gasolineras ${brand.name} más baratas de España hoy. Compara precios del diésel y la gasolina 95 y ahorra en tu ruta preferida.`;
 
     return {
         title,
         description,
         alternates: { canonical: `https://gasolinabarata.org/marca/${slug}` },
         openGraph: {
-            title,
+            title: ogTitle,
             description,
             type: 'website',
             locale: 'es_ES',
@@ -246,6 +273,9 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
                         </div>
                     </div>
                 )}
+
+                {/* Enlace útil a RadarGas: mapa en vivo y alertas de precio */}
+                <RadarGasLiveCta />
 
                 <div style={{ textAlign: 'center', background: 'var(--rg-bg-alt)', padding: '40px 20px', borderRadius: 'var(--rg-radius)', border: '1px solid var(--rg-border)' }}>
                     <h3 style={{ marginBottom: '16px' }}>¿Buscas un {brand.name} cerca de ti?</h3>
