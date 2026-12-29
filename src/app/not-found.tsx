@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
+import Plausible404 from '@/components/Plausible404';
 
 export const metadata: Metadata = {
     title: 'Página no encontrada',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
     return (
         <div className="rg-landing">
+            <Plausible404 />
             <Navbar />
             <section className="seo-section">
                 <div

@@ -50,12 +50,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 {ADSENSE_CLIENT && (
                     <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
                 )}
-                <Script
+                <script
                     defer
                     data-domain="gasolinabarata.org"
-                    src="https://clase-plausible.s0e6bf.easypanel.host/js/script.js"
-                    strategy="beforeInteractive"
+                    src="https://sergi-plausible.vhsxer.easypanel.host/js/script.file-downloads.outbound-links.tagged-events.js"
                 />
+                <script
+                    dangerouslySetInnerHTML={{
+                        __html: 'window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }',
+                    }}
+                />
+                <script src="https://hub.casinuevo.com/soporte/widget.js" data-project="gasolinabarata" data-color="#00C853" defer />
             </head>
             <body style={{ margin: 0, padding: 0, background: '#0A0E14' }}>
                 {children}
@@ -91,9 +96,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                             src={`https://fundingchoicesmessages.google.com/i/${ADSENSE_CLIENT}?ers=1`}
                             strategy="afterInteractive"
                         />
-                        <Script id="fc-signal-present" strategy="afterInteractive">
+                        {/* FC-AUTOCLICK-OFF <Script id="fc-signal-present" strategy="afterInteractive">
                             {`(function(){function s(){[].forEach.call(document.querySelectorAll('.fc-rejected-message,.fc-button'),function(e){e.dispatchEvent(new Event('click'))})}window.googlefc=window.googlefc||{};window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];window.googlefc.callbackQueue.push({CONSENT_DATA_READY:s});})();`}
-                        </Script>
+                        </Script> */}
                         <Script
                             async
                             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}

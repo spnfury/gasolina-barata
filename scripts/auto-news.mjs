@@ -14,8 +14,71 @@ import { readPosts, writePosts } from './lib/blog-store.mjs';
 
 // ── Config ──
 const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
-const GROQ_MODEL = 'llama-3.3-70b-versatile';
+// 2026-09-24: Groq retiró llama-3.3-70b-versatile / llama-3.1-8b-instant (404).
+const GROQ_MODEL = 'openai/gpt-oss-120b';
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
+
+// Rotación de claves (pool GROQ_API_KEYS) + fallback de modelo ante 429.
+const GROQ_KEYS = (process.env.GROQ_API_KEYS || GROQ_API_KEY || '').split(',').map((k) => k.trim()).filter(Boolean);
+async function groqFetchRemote(payload) {
+    const base = payload.model || GROQ_MODEL;
+    const fb = base === 'openai/gpt-oss-20b' ? 'openai/gpt-oss-120b' : 'openai/gpt-oss-20b';
+    const models = base === fb ? [base] : [base, fb];
+    let last;
+    for (const model of models) {
+        for (const key of (GROQ_KEYS.length ? GROQ_KEYS : [''])) {
+            const res = await fetch(GROQ_URL, {
+                method: 'POST',
+                headers: { 'Authorization': `Bearer ${key}`, 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ...payload, model, ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}) }),
+            });
+            if (res.ok) return res;
+            last = res;
+            if (res.status === 429 || res.status >= 500) continue;
+            return res;
+        }
+    }
+    return last;
+}
+
+// ÚLTIMO recurso (2026-09-24): Ollama local retirado (apagado por consumo de
+// CPU). En su lugar, un tercer modelo de Groq con cuota TPM propia.
+const LAST_RESORT_MODEL = 'qwen/qwen3.8-27b';
+async function groqLastResortFetch(payload) {
+    let last;
+    for (const key of (GROQ_KEYS.length ? GROQ_KEYS : [''])) {
+        const res = await fetch(GROQ_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${key}` },
+            body: JSON.stringify({ ...payload, model: LAST_RESORT_MODEL }),
+        });
+        if (res.ok) return res;
+        last = res;
+        if (res.status === 429 || res.status >= 500) continue;
+        return res;
+    }
+    return last;
+}
+
+// Cadena completa: Groq gpt-oss (keys + modelos) → Groq qwen3.8-27b. Mismo contrato que
+// antes (devuelve un Response); el comportamiento normal con Groq no cambia.
+async function groqFetch(payload) {
+    let last = null;
+    try {
+        last = await groqFetchRemote(payload);
+        if (last && last.ok) return last;
+    } catch {
+        // error de red con Groq: probamos el modelo de último recurso igualmente
+    }
+    try {
+        const res = await groqLastResortFetch(payload);
+        if (res && res.ok) return res;
+    } catch {
+        // también falló: devolvemos el último error remoto
+    }
+    if (last) return last;
+    throw new Error('Groq falló en todos los modelos (sin respuesta)');
+}
 const BLOG_FILE = path.join(process.cwd(), 'src/data/blog-posts.json');
 const MAX_NEW_POSTS = 5;
 // Techo del archivo. Al alcanzarlo se deja de generar; nunca se borran posts
@@ -203,22 +266,14 @@ TITULAR: ${originalTitle}
 Desarrolla este tema con contexto sobre el mercado energético español actual, impacto en el consumidor, y consejos prácticos.`;
     }
 
-    const res = await fetch(GROQ_URL, {
-        method: 'POST',
-        headers: {
-            'Authorization': `Bearer ${GROQ_API_KEY}`,
-            'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-            model: GROQ_MODEL,
-            messages: [
-                { role: 'system', content: systemPrompt },
-                { role: 'user', content: userPrompt },
-            ],
-            temperature: 0.7,
-            max_tokens: 2000,
-            response_format: { type: 'json_object' },
-        }),
+    const res = await groqFetch({
+        messages: [
+            { role: 'system', content: systemPrompt },
+            { role: 'user', content: userPrompt },
+        ],
+        temperature: 0.7,
+        max_tokens: 2000,
+        response_format: { type: 'json_object' },
     });
 
     if (!res.ok) {
