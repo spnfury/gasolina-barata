@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { storeUrl, downloadEventClass } from '@/lib/stores';
+import { storeUrl, trackDownloadClick } from '@/lib/stores';
 
 type Platform = 'ios' | 'android' | 'desktop';
 
@@ -30,6 +30,12 @@ interface SmartDownloadButtonProps {
   placement: string;
 }
 
+function onStoreClick(store: 'ios' | 'android', placement: string, href: string) {
+  return () => {
+    trackDownloadClick(store, placement, href);
+  };
+}
+
 /* ─── Badge link (reusable) ─── */
 function StoreBadge({ store, placement }: { store: 'ios' | 'android'; placement: string }) {
   const href = storeUrl(store, placement);
@@ -40,7 +46,13 @@ function StoreBadge({ store, placement }: { store: 'ios' | 'android'; placement:
       : 'Disponible en Google Play';
 
   return (
-    <a href={href} className={downloadEventClass(store, placement)} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block' }}>
+    <a
+      href={href}
+      onClick={onStoreClick(store, placement, href)}
+      target="_blank"
+      rel="noopener noreferrer"
+      style={{ display: 'inline-block' }}
+    >
       <img
         src={src}
         alt={alt}
@@ -165,9 +177,17 @@ export default function SmartDownloadButton({
     }
 
     const store = platform === 'ios' ? 'ios' : 'android';
+    const href = storeUrl(store, placement);
 
     return (
-      <a href={storeUrl(store, placement)} className={`${className ?? ''} ${downloadEventClass(store, placement)}`} style={{...style, display: 'inline-block'}} target="_blank" rel="noopener noreferrer">
+      <a
+        href={href}
+        className={className}
+        style={{...style, display: 'inline-block'}}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={onStoreClick(store, placement, href)}
+      >
         {text}
       </a>
     );
