@@ -99,3 +99,14 @@ else
 fi
 
 echo "==> Deploy OK"
+
+echo "==> social daily"
+sudo -u jenkins env \
+    X_API_KEY="${X_API_KEY:-}" \
+    X_API_SECRET="${X_API_SECRET:-}" \
+    X_ACCESS_TOKEN="${X_ACCESS_TOKEN:-}" \
+    X_ACCESS_SECRET="${X_ACCESS_SECRET:-}" \
+    BSKY_HANDLE="${BSKY_HANDLE:-}" \
+    BSKY_APP_PASSWORD="${BSKY_APP_PASSWORD:-}" \
+    SOCIAL_DRY_RUN="${SOCIAL_DRY_RUN:-}" \
+    node scripts/social-daily.mjs || echo "social-daily falló, continuamos"
