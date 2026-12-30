@@ -1,4 +1,7 @@
+'use client';
+
 import React from 'react';
+import { trackAffiliateClick } from '@/lib/analytics';
 
 /**
  * Bloque de ofertas afiliadas (monetización principal — CPA conductores).
@@ -67,6 +70,14 @@ export default function AffiliateCta({ place }: AffiliateCtaProps) {
                     target="_blank"
                     rel="sponsored nofollow noopener"
                     className="aff-cta"
+                    onClick={() => {
+                        if (!o.url) return;
+                        trackAffiliateClick({
+                            partner: o.key,
+                            placement: `affiliate-${o.key}`,
+                            destinationUrl: o.url,
+                        });
+                    }}
                     style={{
                         display: 'block',
                         padding: '20px 22px',
